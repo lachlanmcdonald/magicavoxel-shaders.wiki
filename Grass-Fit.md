@@ -1,6 +1,6 @@
 > The **grass_fit** shader generates random columns of voxels with a constant distribution; similar to grass or small plants. The color of the voxels is determined by the selected colors in the palette.
 >
-> This shader is similar to the [Grass brush shader](Grass-Brush), except this shader is applied to the entire volume.
+> This shader is similar to the [Grass brush shader](Grass-Brush), except this shader is applied to the entire volume and is applied to the existing volume.
 
 <!-- TOC -->
 - [Parameters](#parameters)
@@ -14,7 +14,7 @@
 Parameter | Description
 --------- | -----------
 **Mode** | Color mode
-**Density** | Size of the area in which a line should be generated. Increasing density will increase the spacing between lines
+**Density** | Size of the area in which a line should be generated (for example, a value of 3 will generate a column in every 3x3 area.) Increasing density will increase the spacing between lines
 **Height** | Maximum height of each column
 **Seed** | Global seed
 

@@ -1,4 +1,4 @@
-> The **gradient** **[brush](Brush-Shaders)** which generates different styles of gradients from the colors selected from the palette.
+> The **gradient** **[brush](Brush-Shaders)** generates different styles of gradients from the colors selected from the palette.
 >
 > To generate radial (circular) gradients, see the [**Radial Gradient**](Gradient-Radial-Brush) brush.
 
