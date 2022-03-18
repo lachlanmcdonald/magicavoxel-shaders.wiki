@@ -13,7 +13,7 @@ Parameter | Description
 
 ## Axis Modes
 
-[Axis Modes](Terms#axis-modes) can use used ensure voxels are only added to certain axes:
+[Axis Modes](Terms#axis-modes) can be used to ensure voxels are only added to certain axes:
 
 <!-- SAMPLE case axis 3 -->
 <table>

@@ -1,10 +1,10 @@
 - cache: 202
-  content: Generates greebles by randomly generating cuboids and subtracting voxels that overlap
+  content: Randomly generates cuboids and then subtracts voxels that overlap.
   heading: greebles1
   href: greebles1
   preview: /icons1/greebles1.png
 - cache: 202
-  content: Generates greebles by randomly generating an uneven grid and then randomly intruding each cell
+  content: Generates an uneven grid and then randomly insets each cell.
   heading: greebles2
   href: greebles2
   preview: /icons1/greebles2.png

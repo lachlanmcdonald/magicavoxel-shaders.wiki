@@ -1,4 +1,4 @@
-> **`greebles1`** is a **[greeble brush](Greeble-Brushes)** that generates greebles by randomly generating cuboids and subtracting voxels that overlap.
+> **`greebles1`** is a **[greeble brush](Greeble-Brushes)** that randomly generates cuboids and then subtracts voxels that overlap.
 
 <!-- TOC -->
 - [Parameters](#parameters)
@@ -115,7 +115,7 @@ Parameter | Description
 
 ## Axis Modes
 
-[Axis Modes](Terms#axis-modes) can use used ensure voxels are only generated on certain axes:
+[Axis Modes](Terms#axis-modes) can be used to ensure voxels are only generated on certain axes:
 
 <!-- SAMPLE greebles1 axis 2 -->
 <table>
