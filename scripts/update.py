@@ -63,17 +63,29 @@ SIDEBAR_PATTERN = re.compile(r"""
 	<!--\s+END\s+-->[\s\n]*      # END marker
 """, re.DOTALL + re.VERBOSE + re.IGNORECASE)
 
+# Pattern to identify download links
+DW_PATTERN = re.compile(r"""
+	[\s\n]*<!--\s+DW\s+  # Start of marker
+	([a-z0-9_]+)             # YAML file
+	\s+-->                   # End of marker
+	.*?                      # HTML
+	<!--\s+END\s+-->[\s\n]*  # END marker
+""", re.DOTALL + re.VERBOSE + re.IGNORECASE)
+
 # Template compiler
 compiler = Compiler()
 
-with open(path.join(BASE_DIR, 'templates', 'list.hbs'), newline='\n') as f:
+with open(path.join(BASE_DIR, 'templates', 'list.hbs')) as f:
 	LIST_TEMPLATE = compiler.compile(f.read().strip())
 
-with open(path.join(BASE_DIR, 'templates', 'sample.hbs'), newline='\n') as f:
+with open(path.join(BASE_DIR, 'templates', 'sample.hbs')) as f:
 	SAMPLES_TEMPLATE = compiler.compile(f.read().strip())
 
-with open(path.join(BASE_DIR, 'templates', 'sidebar.hbs'), newline='\n') as f:
+with open(path.join(BASE_DIR, 'templates', 'sidebar.hbs')) as f:
 	SIDEBAR_TEMPLATE = compiler.compile(f.read().strip())
+
+with open(path.join(BASE_DIR, 'templates', 'dw_links.hbs')) as f:
+	DW_LINK_TEMPLATE = compiler.compile(f.read().strip())
 
 # Load YAML
 print("=> Reading YAML")
@@ -81,7 +93,7 @@ for file_name in listdir(DATA_DIR):
 	if path.splitext(file_name)[1] == '.yml':
 		print("   {}".format(file_name))
 
-		with open(path.join(DATA_DIR, file_name), 'r', newline='\n') as file_handle:
+		with open(path.join(DATA_DIR, file_name), 'r') as file_handle:
 			k = path.splitext(path.basename(file_name))[0]
 			YAML_DATA[k] = yaml.safe_load(file_handle)
 
@@ -128,7 +140,7 @@ def arg_sample_repl(match):
 	}).strip()
 	return '\n\n' + contents + '\n\n'
 
-def sidebar_repl(match):
+def sidebar_repl(matches):
 	contents = SIDEBAR_TEMPLATE({
 		'items': [
 			{"label": 'Home', 'href': 'home'},
@@ -145,15 +157,29 @@ def sidebar_repl(match):
 	}).strip()
 	return '\n\n' + contents + '\n\n'
 
+def dw_link_repl(match):
+	yaml_file = match.group(1)
+	assert yaml_file in YAML_DATA, '"{}" not in data ("{}")'.format(yaml_file, f)
+	assert 'shaders' in YAML_DATA[yaml_file], '"{}" not in data ("{}")'.format('shaders', yaml_file)
+
+	data = YAML_DATA[yaml_file]["shaders"]
+
+	contents = DW_LINK_TEMPLATE({
+		'args': ' '.join(['DW', yaml_file]),
+	}).strip()
+	return '\n\n' + contents + '\n\n'
+
+
 # Process markdown files
 for f in listdir(BASE_DIR):
 	if path.splitext(f)[1] == '.md':
-		with open(f, 'r', newline='\n') as h:
+		with open(f, 'r') as h:
 			contents = h.read()
 
 			# Templates
 			new_contents = LIST_PATTERN.sub(list_repl, contents)
 			new_contents = SAMPLE_PATTERN.sub(arg_sample_repl, new_contents)
+			new_contents = DW_PATTERN.sub(dw_link_repl, new_contents)
 
 			# Sidebar
 			new_contents = SIDEBAR_PATTERN.sub(sidebar_repl, new_contents)
@@ -176,7 +202,7 @@ for f in listdir(BASE_DIR):
 				toc = '\n'.join(toc) + '\n<!-- END -->\n\n'
 				new_contents = new_contents.replace(existing_toc[0], toc, 1)
 
-		with open(f, 'w', newline='\n') as h:
+		with open(f, 'w') as h:
 			h.write(new_contents.strip() + '\n')
 
 # Check for unused YAML files

@@ -1,7 +1,5 @@
 shaders:
 - primitive\stairs
- - primitive\stairs_runs
- - primitive\stairs_stringer
 directions:
 - label: Direction
   src: /0.10.3/stairs_direction0.png
