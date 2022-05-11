@@ -162,6 +162,8 @@ def dw_link_repl(match):
 	assert yaml_file in YAML_DATA, '"{}" not in data ("{}")'.format(yaml_file, f)
 	assert 'shaders' in YAML_DATA[yaml_file], '"{}" not in data ("{}")'.format('shaders', yaml_file)
 
+	SEEN_YAML_DATA.append(yaml_file)
+
 	shaders = []
 	for name in YAML_DATA[yaml_file]["shaders"]:
 		fix_name = re.sub(r'[\/\\]+', '/', name)
