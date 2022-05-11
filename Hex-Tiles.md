@@ -4,6 +4,7 @@
 - [Parameters](#parameters)
 - [Scale](#scale)
 - [Outline](#outline)
+<!-- END -->
 
 ## Parameters
 
