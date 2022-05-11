@@ -6,6 +6,7 @@
   - [Mode: `0`](#mode-0)
   - [Mode: `1`](#mode-1)
 - [Examples](#examples)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -94,4 +95,10 @@ Parameter | Description
 		<td width="50%"><img width="100%" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/0.10.5/prism_example1.jpg" alt=""></td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW prism -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [primitive/prism](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/primitive/prism.txt)
 <!-- END -->

@@ -6,6 +6,7 @@
 - [Parameters](#parameters)
   - [Mode](#mode)
 - [Examples](#examples)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -56,4 +57,11 @@ There are 3 distinct color modes for generating voxels, as outlined below:
 		<td width="33.33%"><img width="100%" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/0.10.5/sand_example12.png" alt=""></td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW sand -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [sand](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/sand.txt)
+- [sand2](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/sand2.txt)
 <!-- END -->

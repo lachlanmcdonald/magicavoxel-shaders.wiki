@@ -7,6 +7,7 @@
   - [Mode](#mode)
   - [Direction](#direction)
   - [Noise](#noise)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -119,4 +120,10 @@ Parameter | Description
 		<th>Noise: <code>40</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW gradient -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/gradient](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/gradient.txt)
 <!-- END -->

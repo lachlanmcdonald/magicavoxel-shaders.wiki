@@ -6,6 +6,7 @@
 - [Parameters](#parameters)
 - [Shaders](#shaders)
 - [Examples](#examples)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -16,7 +17,7 @@ Parameter | Description
 
 ## Shaders
 
-<!-- SAMPLE flood shaders 2 -->
+<!-- SAMPLE flood shader_examples 2 -->
 <table>
 	<tr>
 		<td width="50%"><img width="100%" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/caf97416-2a0d-4bde-a839-8f3f2d50e5a5/flood_1.png" alt="Example of the flood shader"></td>
@@ -44,4 +45,11 @@ Parameter | Description
 		<td valign="top">Using <code>flood</code> to engulf in fog using cloud materials</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW flood -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [flood](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/flood.txt)
+- [flood2](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/flood2.txt)
 <!-- END -->

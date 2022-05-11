@@ -6,6 +6,7 @@
   - [Auto Balance](#auto-balance)
   - [Reverse](#reverse)
 - [Examples](#examples)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -95,4 +96,10 @@ If **Auto Balance** is `1`, any unselected colors that were used by the texture 
 		<td valign="top">Results</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW heightmap -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [heightmap](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/heightmap.txt)
 <!-- END -->

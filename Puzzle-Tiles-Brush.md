@@ -7,6 +7,7 @@
   - [Line Width](#line-width)
   - [Noise](#noise)
 - [Examples](#examples)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -123,4 +124,10 @@ There are 5 distinct color modes for generating patterns:
 		<td width="50%"><img width="100%" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/0.10.5/tiles_puzzle_example1.jpg" alt="Example"></td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW tiles_puzzle -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/tiles_puzzle](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/tiles_puzzle.txt)
 <!-- END -->

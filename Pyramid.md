@@ -5,6 +5,7 @@
 - [Axis Modes](#axis-modes)
   - [Noise](#noise)
 - [Notes](#notes)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -65,3 +66,9 @@ Noise will accumulate. For example, for a value of `0.1`, the original pattern i
 ## Notes
 
 - `pyramid2` has been removed as it is no longer as useful with multiple volumes/World feature.
+
+<!-- DW pyramid -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [pyramid](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/pyramid.txt)
+<!-- END -->

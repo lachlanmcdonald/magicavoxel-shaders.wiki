@@ -5,6 +5,7 @@
   - [Modes](#modes)
   - [Width, Height & Depth](#width-height--depth)
 - [Axis Modes](#axis-modes)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -79,4 +80,10 @@ Parameter | Description
 		<th>Z-axis mode</th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW greebles2 -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [primitive/greebles2](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/primitive/greebles2.txt)
 <!-- END -->

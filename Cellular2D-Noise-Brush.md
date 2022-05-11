@@ -8,6 +8,7 @@
   - [Noise](#noise)
   - [Power](#power)
   - [Steps](#steps)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -164,4 +165,10 @@ Parameter | Description
 		<th>Steps: <code>16</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW cellular2D -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [noise/cellular2D](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/noise/cellular2D.txt)
 <!-- END -->

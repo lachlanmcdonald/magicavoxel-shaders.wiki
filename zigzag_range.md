@@ -4,6 +4,7 @@
 - [Parameters](#parameters)
   - [Direction](#direction)
 - [Examples](#examples)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -52,4 +53,10 @@ Setting either of the colors to `0` will result in empty voxels.
 		<td width="33.33%"><img width="100%" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/0.10.2/zigzag_range_example2.png" alt="Example"></td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW zigzag -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/zigzag_range](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/zigzag_range.txt)
 <!-- END -->

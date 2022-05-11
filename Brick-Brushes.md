@@ -8,6 +8,7 @@
   - [Grout Size](#grout-size)
   - [Noise](#noise)
   - [Threshold](#threshold)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -96,4 +97,11 @@ Parameter | Description
 		<th>Threshold: <code>60</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW brick -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/bricks](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/bricks.txt)
+- [brush/bricks_vert](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/bricks_vert.txt)
 <!-- END -->

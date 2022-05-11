@@ -6,6 +6,7 @@
   - [Min & Max](#min--max)
   - [Line Width](#line-width)
   - [Noise](#noise)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -113,4 +114,10 @@ There are 5 distinct color modes for generating patterns, as outlined below:
 		<td valign="top">Tiles are colored between the selected colors in a repeating pattern along the X-axis</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW tiles_uneven -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/tiles_uneven](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/tiles_uneven.txt)
 <!-- END -->

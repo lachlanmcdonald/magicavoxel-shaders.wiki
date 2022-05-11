@@ -4,6 +4,7 @@
 - [Parameters](#parameters)
   - [Modes](#modes)
   - [Line Width](#line-width)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -55,4 +56,10 @@ Parameter | Description
 		<th>Line Width: <code>2</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW weave -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/weave](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/weave.txt)
 <!-- END -->

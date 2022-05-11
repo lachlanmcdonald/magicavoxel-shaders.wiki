@@ -11,6 +11,7 @@
   - [Growth](#growth)
 - [Examples](#examples)
 - [Notes](#notes)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -120,3 +121,9 @@ There are 4 distinct color modes for generating voxels, as outlined below:
 ## Notes
 
 - The `grass_inv` shader was replaced by the **Direction** parameter
+
+<!-- DW grass -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/grass](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/grass.txt)
+<!-- END -->

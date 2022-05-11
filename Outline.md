@@ -5,6 +5,7 @@
 <!-- TOC -->
 - [Parameters](#parameters)
 - [Examples](#examples)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -28,4 +29,11 @@ Parameter | Description
 		<td valign="top"><code>outline2</code>, with the lighter green and white selected in the palette.</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW outline -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [outline](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/outline.txt)
+- [outline2](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/outline2.txt)
 <!-- END -->

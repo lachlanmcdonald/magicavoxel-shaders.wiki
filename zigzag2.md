@@ -4,6 +4,7 @@
 - [Parameters](#parameters)
   - [Direction](#direction)
 - [Examples](#examples)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -53,4 +54,10 @@ Setting either of the colors to `0` will result in empty voxels.
 		<td width="33.33%"><img width="100%" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/0.10.2/zigzag2_example2.png" alt=""></td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW zigzag2 -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/zigzag2](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/zigzag2.txt)
 <!-- END -->

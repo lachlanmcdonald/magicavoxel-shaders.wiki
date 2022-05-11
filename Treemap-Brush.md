@@ -3,6 +3,7 @@
 <!-- TOC -->
 - [Parameters](#parameters)
   - [Mode](#mode)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -38,4 +39,10 @@ Parameter | Description
 		<td valign="top">Same as mode <code>1</code> but in reverse</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW treemap -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/treemap](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/treemap.txt)
 <!-- END -->
