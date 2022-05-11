@@ -4,6 +4,7 @@
 - [Parameters](#parameters)
   - [Direction](#direction)
 - [Examples](#examples)
+<!-- END -->
 
 ## Parameters
 

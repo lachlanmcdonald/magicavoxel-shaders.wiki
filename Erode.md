@@ -8,6 +8,7 @@
   - [Scale](#scale)
   - [Seed](#seed)
 - [Examples](#examples)
+<!-- END -->
 
 ## Parameters
 

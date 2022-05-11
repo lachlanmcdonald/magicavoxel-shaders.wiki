@@ -5,6 +5,7 @@
 - [Axis Modes](#axis-modes)
   - [Noise](#noise)
 - [Notes](#notes)
+<!-- END -->
 
 ## Parameters
 

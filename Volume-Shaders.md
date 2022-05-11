@@ -3,6 +3,7 @@
 <!-- TOC -->
 - [How to use a Brush Shader](#how-to-use-a-brush-shader)
 - [List of shaders](#list-of-shaders)
+<!-- END -->
 
 ## How to use a Brush Shader
 

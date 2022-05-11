@@ -5,6 +5,7 @@
   - [Modes](#modes)
   - [Size](#size)
   - [Noise](#noise)
+<!-- END -->
 
 ## Parameters
 

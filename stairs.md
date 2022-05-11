@@ -5,6 +5,7 @@
   - [Mode](#mode)
   - [Direction](#direction)
   - [Height](#height)
+<!-- END -->
 
 ## Parameters
 

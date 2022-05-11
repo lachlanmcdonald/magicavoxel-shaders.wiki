@@ -8,6 +8,7 @@
   - [Noise](#noise)
   - [Power](#power)
   - [Steps](#steps)
+<!-- END -->
 
 ## Parameters
 

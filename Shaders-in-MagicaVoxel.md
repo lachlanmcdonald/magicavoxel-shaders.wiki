@@ -22,9 +22,11 @@
   - [Determine if the provided color is one of the selected colors](#determine-if-the-provided-color-is-one-of-the-selected-colors)
 - [Logging](#logging)
     - [MacOS](#macos)
+    - [Windows](#windows)
 - [Editing](#editing)
   - [Changing MagicaVoxel's default shader directory](#changing-magicavoxels-default-shader-directory)
   - [Visual Studio Code](#visual-studio-code)
+<!-- END -->
 
 ## Writing shaders
 

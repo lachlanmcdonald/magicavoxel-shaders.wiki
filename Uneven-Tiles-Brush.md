@@ -6,6 +6,7 @@
   - [Min & Max](#min--max)
   - [Line Width](#line-width)
   - [Noise](#noise)
+<!-- END -->
 
 ## Parameters
 

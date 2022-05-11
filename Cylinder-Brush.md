@@ -6,6 +6,7 @@
   - [Thickness](#thickness)
   - [Volume Sizes](#volume-sizes)
 - [Examples](#examples)
+<!-- END -->
 
 ## Parameters
 

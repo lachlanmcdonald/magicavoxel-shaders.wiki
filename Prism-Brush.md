@@ -6,6 +6,7 @@
   - [Mode: `0`](#mode-0)
   - [Mode: `1`](#mode-1)
 - [Examples](#examples)
+<!-- END -->
 
 ## Parameters
 

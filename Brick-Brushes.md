@@ -8,6 +8,7 @@
   - [Grout Size](#grout-size)
   - [Noise](#noise)
   - [Threshold](#threshold)
+<!-- END -->
 
 ## Parameters
 

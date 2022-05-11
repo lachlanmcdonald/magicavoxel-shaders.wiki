@@ -7,6 +7,7 @@
   - [Mode](#mode)
   - [Direction](#direction)
   - [Noise](#noise)
+<!-- END -->
 
 ## Parameters
 

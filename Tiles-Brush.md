@@ -3,6 +3,7 @@
 <!-- TOC -->
 - [Parameters](#parameters)
 - [Examples](#examples)
+<!-- END -->
 
 ## Parameters
 

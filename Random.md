@@ -6,6 +6,7 @@
 - [Parameters](#parameters)
   - [Threshold](#threshold)
 - [Axis Modes](#axis-modes)
+<!-- END -->
 
 ## Parameters
 

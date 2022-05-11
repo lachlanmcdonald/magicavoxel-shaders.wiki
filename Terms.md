@@ -3,6 +3,7 @@
 <!-- TOC -->
 - [Axis Modes](#axis-modes)
 - [Seeds](#seeds)
+<!-- END -->
 
 ## Axis Modes
 

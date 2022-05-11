@@ -10,6 +10,7 @@
   - [Scale](#scale)
   - [Power](#power)
   - [Dither](#dither)
+<!-- END -->
 
 ## Parameters
 

@@ -5,6 +5,7 @@
   - [Thickness](#thickness)
 - [Axis Modes](#axis-modes)
 - [Examples](#examples)
+<!-- END -->
 
 ## Parameters
 

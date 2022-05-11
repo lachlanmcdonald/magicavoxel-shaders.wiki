@@ -7,6 +7,7 @@
   - [Line Width](#line-width)
   - [Noise](#noise)
 - [Examples](#examples)
+<!-- END -->
 
 ## Parameters
 

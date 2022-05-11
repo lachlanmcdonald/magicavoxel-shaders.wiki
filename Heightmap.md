@@ -6,6 +6,7 @@
   - [Auto Balance](#auto-balance)
   - [Reverse](#reverse)
 - [Examples](#examples)
+<!-- END -->
 
 ## Parameters
 

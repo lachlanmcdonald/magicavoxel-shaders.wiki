@@ -11,6 +11,7 @@
   - [Gain](#gain)
   - [Lucanarity](#lucanarity)
   - [Noise](#noise)
+<!-- END -->
 
 ## Parameters
 
