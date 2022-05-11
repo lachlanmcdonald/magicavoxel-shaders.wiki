@@ -5,6 +5,8 @@
   - [Mode](#mode)
   - [Direction](#direction)
   - [Stringer](#stringer)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -63,4 +65,10 @@ Mode | Description
 		<th>Stringer: <code>4</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW stairs_stringer -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [primitive/stairs_stringer](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/primitive/stairs_stringer.txt)
 <!-- END -->

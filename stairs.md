@@ -5,6 +5,8 @@
   - [Mode](#mode)
   - [Direction](#direction)
   - [Height](#height)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -61,4 +63,10 @@ Mode | Description
 		<th>Height: <code>3</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW stairs -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [primitive/stairs](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/primitive/stairs.txt)
 <!-- END -->

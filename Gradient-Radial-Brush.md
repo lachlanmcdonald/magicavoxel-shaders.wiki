@@ -10,6 +10,8 @@
   - [Scale](#scale)
   - [Power](#power)
   - [Dither](#dither)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -143,4 +145,10 @@ Parameter | Description
 		<th>Dither: <code>40</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW gradient_radial -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/gradient_radial](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/gradient_radial.txt)
 <!-- END -->

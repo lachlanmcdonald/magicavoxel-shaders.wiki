@@ -1,3 +1,5 @@
+shaders:
+- grass_fit
 examples:
 - alt: Before
   src: /0.13.0/grass_fit0.jpg

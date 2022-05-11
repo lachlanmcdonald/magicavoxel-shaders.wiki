@@ -104,8 +104,8 @@ MAPPING = [
 ]
 
 # Load YAML data
-BASE_DIR = path.dirname(__file__)
-DATA_DIR = path.join(BASE_DIR, 'data')
+BASE_DIR = path.dirname(path.dirname(__file__))
+DATA_DIR = path.join(BASE_DIR, '..', 'data')
 
 YAML_DATA = {}
 print("=> Reading YAML")

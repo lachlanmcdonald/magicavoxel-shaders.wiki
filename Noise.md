@@ -6,6 +6,8 @@
 - [Parameters](#parameters)
   - [Sizes](#sizes)
 - [Axis Modes](#axis-modes)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -59,4 +61,10 @@ Axis modes can use used to only add noise on certain axes:
 		<th>Z-axis mode</th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW noise -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [noise](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/noise.txt)
 <!-- END -->

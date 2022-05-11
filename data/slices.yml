@@ -1,0 +1,4 @@
+shaders:
+- slice_x
+- slice_y
+- slice_z

@@ -1,3 +1,5 @@
+shaders:
+- brush\gradient_radial
 direction:
   - src: /0.13.0/gradient_radial_direction0.png
     label: Direction

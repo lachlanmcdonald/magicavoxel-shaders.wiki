@@ -7,6 +7,8 @@
   - [Height](#height)
   - [X/Y Gap](#xy-gap)
   - [Z Gap](#z-gap)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -118,4 +120,10 @@ Mode | Description
 		<th>Z Gap: <code>3</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW stairs_runs -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [primitive/stairs_runs](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/primitive/stairs_runs.txt)
 <!-- END -->

@@ -23,3 +23,10 @@ Parameter | Description
 	</tr>
 </table>
 <!-- END -->
+
+<!-- DW soil -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [soil](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/soil.txt)
+- [soil_replace](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/soil_replace.txt)
+<!-- END -->

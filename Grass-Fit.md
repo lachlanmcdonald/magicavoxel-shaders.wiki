@@ -6,6 +6,8 @@
 - [Parameters](#parameters)
 - [Examples](#examples)
 - [Notes](#notes)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -34,3 +36,9 @@ Parameter | Description
 ## Notes
 
 - The shader will cause issues when used with the _Marquee Select_ tool
+
+<!-- DW grass_fit -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [grass_fit](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/grass_fit.txt)
+<!-- END -->

@@ -11,6 +11,8 @@
   - [Gain](#gain)
   - [Lucanarity](#lucanarity)
   - [Noise](#noise)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -202,4 +204,10 @@ Parameter | Description
 		<th>Noise: <code>100</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW terrain -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [noise/terrain](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/noise/terrain.txt)
 <!-- END -->

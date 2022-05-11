@@ -1,3 +1,5 @@
+shaders:
+- erode
 exmaples:
   - src: /0.13.0/erosion_base.jpg
     text: Befrore

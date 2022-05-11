@@ -1,3 +1,5 @@
+shaders:
+- cover
 examples:
 - src: /0.10.5/cover_example0.jpg
   text: Original

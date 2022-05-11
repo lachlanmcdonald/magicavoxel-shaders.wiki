@@ -4,6 +4,8 @@
 - [Parameters](#parameters)
 - [Axis Modes](#axis-modes)
 - [Examples](#examples)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -55,4 +57,10 @@ Parameter | Description
 		<td valign="top">Using <code>case</code> and SSR materials to create a plastic/rubber texture</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW case -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [case](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/case.txt)
 <!-- END -->

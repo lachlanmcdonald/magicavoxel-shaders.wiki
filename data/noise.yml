@@ -1,3 +1,5 @@
+shaders:
+- noise
 axis:
 - alt: Example of no set axis mode
   label: No set axis mode

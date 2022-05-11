@@ -22,9 +22,11 @@
   - [Determine if the provided color is one of the selected colors](#determine-if-the-provided-color-is-one-of-the-selected-colors)
 - [Logging](#logging)
     - [MacOS](#macos)
+    - [Windows](#windows)
 - [Editing](#editing)
   - [Changing MagicaVoxel's default shader directory](#changing-magicavoxels-default-shader-directory)
   - [Visual Studio Code](#visual-studio-code)
+<!-- END -->
 
 ## Writing shaders
 
@@ -55,11 +57,11 @@ float map(vec3 v) {
 
 > Note that the shaders use the term **arg** (short for **argument**) when referring to the shader inputs you see within the UI.
 > 
-> However, to avoid confusion between a *shader argument* and a *function argument*, *shader arguments* are referred to instead as a **parameter** throughout this documentation.
+> However, to avoid confusion between a *shader argument* and a *function argument* (in the shader itself), *shader arguments* are instead referred as a **parameter** throughout this documentation.
 
 - All parameters are passed through to the shader as a `float`.
 - The order that the **arg** tags are defined is the order that they appear within the UI.
-- In previous versions of MagicaVoxel, there was a limit to the number of parameters which could be passed to a shader. In current versions, this limit no longer applies.
+- As of `0.99.7.0`, a shader can have up to 16 parameters. If a shader defines more than 16 parameters, the shader may not compile or the additional parameters will not be set.
 
 Key | Description
 --- | ---
@@ -88,7 +90,7 @@ Variable | Type | Purpose
 `i_num_color_sels` | `int` | The number of selected colors
 `i_axis` | `vec3` | The selected axis mode. Each component corresponds to the selected axis mode. If a mode is selected, the value will be `1.0`, otherwise it will be `0.0`. If all components are `0.0` or `1.0`, an axis-mode is not selected.
 `i_mirror` | `vec3` | The selected mirror mode. Each component corresponds to the selected mirror mode. If a mode is selected, the value will be `1.0`, otherwise it will be `0.0`. If all components are `0.0` or `1.0`, an mirror mode is not selected.
-`i_iter` | `vec3` | The current iteration, which is normally `0.0` unless the user has set a higher value when running the shader. This value only applies when the shader is run over the volume, and not used as a brush.
+`i_iter` | `vec3` | The current iteration, which is `0.0` unless the user has set a higher value when running the shader. This value only applies when the shader is run over the volume, and not used as a brush.
 
  - In previous versions of MagicaVoxel, prior to the introduction of the *shader UI*, shaders could only be executed via the console. MagicaVoxel provided the `i_args` variable (`float[]`) with each index corresponding to the provided parameters. This is provided for backward compatibility but should not be used. Instead, parameters should be defined within the shader header and assigned to a variable using `var`.
  - In previous versions of MagicaVoxel, these variables were written in camel-case not snake-case; i.e. `iArgs` instead of `i_args`. The camel-case variables are still provided for backward compatibility, but you should use the variables above to future-proof your shader.
@@ -126,6 +128,7 @@ Some hardware will not allow the extension of internal functions with a differen
 For instance, the following code (which attempts to create a new version of `mod` to work with only `int`s) will not work on all systems:
 
 ```glsl
+// Error
 int mod(int a, int b) {
 	return int(mod(float(a), float(b)));
 }
@@ -134,6 +137,7 @@ int mod(int a, int b) {
 Instead, it should be given a different name:
 
 ```glsl
+// Correct
 int imod(int a, int b) {
 	return int(mod(float(a), float(b)));
 }
@@ -141,7 +145,7 @@ int imod(int a, int b) {
 
 ### Type casting
 
-Some hardware cannot coercion between `int` and `float`, and instead require an explicit command. You should always explicitly cast from `int` to `float` and vice versa.
+Some hardware cannot coerce between `int` and `float` , and will require an explicit cast. You should always explicitly cast from `int` to `float` and vice versa.
 
 i.e.
 
@@ -180,19 +184,7 @@ vec3 v = floor(v);
 
 ### `voxel` always refers to original model
 
-`voxel()` always refers to the original model. For example:
-
-```glsl
-float map(vec3 v) {
-	if (all(equal(v, vec3(0.0, 0.0, 0.0)))) {
-		return 1.0;
-	} else {
-		return voxel(vec3(0.0, 0.0, 0.0));
-	}
-}
-```
-
-Will not result in the entire model being replaced with index `0`. Instead, all voxels will be replaced with the original index at position `0,0,0`.
+The shader is run once per voxel in the volume or brush, in a non-specified order. As such, no data is shared between each execution of the shader and `voxel()` will always refer to the original model.
 
 ### Functions must be declared before they are used
 
@@ -220,7 +212,7 @@ It is best to initialise arrays with fewer than 255 elements.
 
 ### Using the `voxel` function beyond the volume size
 
-`voxel()` for retrieving a color index will return `0.0` when addressing beyond the volume size. Therefore, it is not necessary to check whether the co-ordinates are out-of-bounds before calling `voxel`.
+`voxel()` will return `0.0` when addressing beyond the volume size. Therefore, it is not necessary to check whether the co-ordinates are out-of-bounds before calling `voxel`.
 
 ```glsl
 voxel(500.0, 500.0, 500.0); // 0.0
@@ -229,7 +221,7 @@ voxel(-1.0, -1.0, -1.0); // 0.0
 
 ### _Marquee tool_
 
-MagicaVoxel's _Marquee tool_ (where you can select voxels to limit your drawing) also applies to shaders. Shaders can only access the selected voxels. MagicaVoxel treats unselected voxels the same as an empty location, which can cause issues with shaders.
+MagicaVoxel's _Marquee tool_ (where you can select voxels to limit your drawing) also applies to shaders. Shaders can only access the selected voxels. MagicaVoxel treats unselected voxels the same as an empty location, having a index of `0.0`, which can cause issues with shaders which rely on checking adjacent voxels.
 
 ## Snippets
 
@@ -287,13 +279,15 @@ In **Terminal**, navigate to your MagicaVoxel installation and run:
 
 Compile errors will be logged whenever the shader is selected in the UI. At the moment, the line numbers do not correspond to the source file.
 
+#### Windows
+
+> Not yet determined.
+
 ## Editing
 
 ### Changing MagicaVoxel's default shader directory
 
 By default, shaders are loaded from MagicaVoxel's `shader` director. However, you can set a new path by changing the `dir_xs_shader` parameter within `config/config.txt` and specifying the new path:
-
-i.e.
 
 ```
 dir_xs_shader : "/Users/lachlan/magicavoxel-shaders/shader"
@@ -310,7 +304,7 @@ In **Visual Studio Code**, GLSL shader syntax-highlighting can be enabled with t
 ```json
 {
 	"files.associations": {
-		"**/shader/**/*.txt": "glsl"
+		"**/*.txt": "glsl"
 	}
 }
 ```

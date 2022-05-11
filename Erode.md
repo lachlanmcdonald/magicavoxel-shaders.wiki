@@ -8,6 +8,8 @@
   - [Scale](#scale)
   - [Seed](#seed)
 - [Examples](#examples)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -86,4 +88,10 @@ The **Seed** affects the generation of the 3D noise used to erode the volume. Ho
 		<td valign="top">After</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW erode -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [erode](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/erode.txt)
 <!-- END -->

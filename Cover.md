@@ -45,3 +45,9 @@ Parameter | Description
 	</tr>
 </table>
 <!-- END -->
+
+<!-- DW cover -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [cover](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/cover.txt)
+<!-- END -->

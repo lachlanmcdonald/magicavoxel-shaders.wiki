@@ -5,6 +5,8 @@
   - [Modes](#modes)
   - [Size](#size)
   - [Noise](#noise)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -75,4 +77,10 @@ Parameter | Description
 		<th>Noise: <code>50</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW truchet -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/truchet](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/truchet.txt)
 <!-- END -->

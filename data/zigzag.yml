@@ -1,3 +1,5 @@
+shaders:
+- brush\zigzag_range
 range_directions:
 - label: Direction
   src: /0.10.4/zigzag_range_direction0.png

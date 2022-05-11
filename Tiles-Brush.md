@@ -3,6 +3,8 @@
 <!-- TOC -->
 - [Parameters](#parameters)
 - [Examples](#examples)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -30,4 +32,10 @@ Parameter | Description
 		<td valign="top">10x5x1</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW tiles -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/tiles](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/tiles.txt)
 <!-- END -->

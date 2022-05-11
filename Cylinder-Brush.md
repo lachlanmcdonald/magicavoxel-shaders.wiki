@@ -6,6 +6,8 @@
   - [Thickness](#thickness)
   - [Volume Sizes](#volume-sizes)
 - [Examples](#examples)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -82,4 +84,10 @@ Parameter | Description
 		<td valign="top">Warp Pipe</td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW cylinder -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [primitive/cylinder](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/primitive/cylinder.txt)
 <!-- END -->

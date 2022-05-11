@@ -6,3 +6,11 @@ Parameter | Description
 --------- | -----------
 **Offset** | Offset of the segment to remove
 **Count** | Number of segments to remove
+
+<!-- DW slices -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [slice_x](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/slice_x.txt)
+- [slice_y](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/slice_y.txt)
+- [slice_z](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/slice_z.txt)
+<!-- END -->

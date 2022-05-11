@@ -1,3 +1,5 @@
+shaders:
+- noise\terrain
 contrast:
   - src: /0.13.0/terrain_contrast30.jpg
     label: Contrast

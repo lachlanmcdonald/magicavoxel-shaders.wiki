@@ -5,6 +5,8 @@
   - [Thickness](#thickness)
 - [Axis Modes](#axis-modes)
 - [Examples](#examples)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -82,4 +84,10 @@ Setting **Color A** to `0` will result in gaps, instead of lines. Similarly, set
 		<td width="50%"><img width="100%" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/239ce726-a6bd-4d08-b68b-21e125a27337/magica_grid_4.png" alt=""></td>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW grid -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/grid](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/grid.txt)
 <!-- END -->

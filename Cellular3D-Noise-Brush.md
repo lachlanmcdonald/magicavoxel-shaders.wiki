@@ -8,6 +8,8 @@
   - [Noise](#noise)
   - [Power](#power)
   - [Cavity](#cavity)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -152,4 +154,10 @@ Parameter | Description
 		<th>Cavity: <code>80</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW cellular3D -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [noise/cellular3D](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/noise/cellular3D.txt)
 <!-- END -->

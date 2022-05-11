@@ -3,6 +3,7 @@
 - [Primitive Brush Shaders](#primitive-brush-shaders)
 - [Volume Shaders](#volume-shaders)
 - [Notes](#notes)
+<!-- END -->
 
 ## Brush Shaders
 

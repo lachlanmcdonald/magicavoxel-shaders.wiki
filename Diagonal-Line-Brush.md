@@ -4,6 +4,8 @@
 - [Parameters](#parameters)
   - [Directions](#directions)
 - [Notes](#notes)
+- [Download](#download)
+<!-- END -->
 
 ## Parameters
 
@@ -70,3 +72,9 @@ The widths of the lines are independant of the number of selected colors from th
 ## Notes
 
 - `diagonal` replaces `diagonal2`, `diagonal3`, and `diagonal_range` from previous releases.
+
+<!-- DW diagonal -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [brush/diagonal](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/brush/diagonal.txt)
+<!-- END -->

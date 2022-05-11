@@ -6,9 +6,16 @@
 
 from os import path, listdir
 from pybars import Compiler
-import sys
 import yaml
 import re
+
+BASE_DIR = path.abspath(path.dirname(path.dirname(__file__)))
+DATA_DIR = path.join(BASE_DIR, 'data')
+IMAGE_BASE_URL = 'https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders'
+
+# Load YAML data
+YAML_DATA = {}
+SEEN_YAML_DATA = []
 
 # LIST template marker pattern
 LIST_PATTERN = re.compile(r"""
@@ -44,10 +51,10 @@ HEADING_PATTERN = re.compile(r"""
 
 # Pattern to identify existing TOC
 TOC_PATTERN = re.compile(r"""
-	<!--\s+TOC\s+-->      # TOC marker
-	(?:\s*-\s+[^\n]+\n)*  # List items
-	\n+					  # New lines
-""", re.VERBOSE)
+	<!--\s+TOC\s+-->        # Marker
+	.*?                     # HTML
+	<!--\s+END\s+-->[\s\n]* # END marker
+""", re.DOTALL + re.VERBOSE + re.IGNORECASE)
 
 # Pattern to identify sidebar links
 SIDEBAR_PATTERN = re.compile(r"""
@@ -56,33 +63,39 @@ SIDEBAR_PATTERN = re.compile(r"""
 	<!--\s+END\s+-->[\s\n]*      # END marker
 """, re.DOTALL + re.VERBOSE + re.IGNORECASE)
 
-IMAGE_BASE_URL = 'https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders'
+# Pattern to identify download links
+DW_PATTERN = re.compile(r"""
+	[\s\n]*<!--\s+DW\s+  # Start of marker
+	([a-z0-9_]+)             # YAML file
+	\s+-->                   # End of marker
+	.*?                      # HTML
+	<!--\s+END\s+-->[\s\n]*  # END marker
+""", re.DOTALL + re.VERBOSE + re.IGNORECASE)
 
 # Template compiler
 compiler = Compiler()
 
-with open(path.join(path.dirname(__file__), 'templates', 'list.hbs')) as f:
+with open(path.join(BASE_DIR, 'templates', 'list.hbs')) as f:
 	LIST_TEMPLATE = compiler.compile(f.read().strip())
 
-with open(path.join(path.dirname(__file__), 'templates', 'sample.hbs')) as f:
+with open(path.join(BASE_DIR, 'templates', 'sample.hbs')) as f:
 	SAMPLES_TEMPLATE = compiler.compile(f.read().strip())
 
-with open(path.join(path.dirname(__file__), 'templates', 'sidebar.hbs')) as f:
+with open(path.join(BASE_DIR, 'templates', 'sidebar.hbs')) as f:
 	SIDEBAR_TEMPLATE = compiler.compile(f.read().strip())
 
-# Load YAML data
-DATA_DIR = path.join(path.dirname(__file__), 'data')
-YAML_DATA = {}
-SEEN_YAML_DATA = []
+with open(path.join(BASE_DIR, 'templates', 'dw_links.hbs')) as f:
+	DW_LINK_TEMPLATE = compiler.compile(f.read().strip())
 
+# Load YAML
 print("=> Reading YAML")
-for fp in listdir(DATA_DIR):
-	if path.splitext(fp)[1] == '.yml':
-		print("   {}".format(fp))
+for file_name in listdir(DATA_DIR):
+	if path.splitext(file_name)[1] == '.yml':
+		print("   {}".format(file_name))
 
-		with open(path.join(DATA_DIR, fp), 'r') as fh:
-			k = path.splitext(path.basename(fp))[0]
-			YAML_DATA[k] = yaml.safe_load(fh)
+		with open(path.join(DATA_DIR, file_name), 'r') as file_handle:
+			k = path.splitext(path.basename(file_name))[0]
+			YAML_DATA[k] = yaml.safe_load(file_handle)
 
 
 def chunks(j, n):
@@ -127,7 +140,7 @@ def arg_sample_repl(match):
 	}).strip()
 	return '\n\n' + contents + '\n\n'
 
-def sidebar_repl(match):
+def sidebar_repl(matches):
 	contents = SIDEBAR_TEMPLATE({
 		'items': [
 			{"label": 'Home', 'href': 'home'},
@@ -144,8 +157,31 @@ def sidebar_repl(match):
 	}).strip()
 	return '\n\n' + contents + '\n\n'
 
+def dw_link_repl(match):
+	yaml_file = match.group(1)
+	assert yaml_file in YAML_DATA, '"{}" not in data ("{}")'.format(yaml_file, f)
+	assert 'shaders' in YAML_DATA[yaml_file], '"{}" not in data ("{}")'.format('shaders', yaml_file)
+
+	SEEN_YAML_DATA.append(yaml_file)
+
+	shaders = []
+	for name in YAML_DATA[yaml_file]["shaders"]:
+		fix_name = re.sub(r'[\/\\]+', '/', name)
+
+		shaders.append({
+			"name": fix_name,
+			"url": "https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/%s.txt" % fix_name
+		})
+
+	contents = DW_LINK_TEMPLATE({
+		'args': ' '.join(['DW', yaml_file]),
+		'shaders': shaders,
+	}).strip()
+	return '\n\n' + contents + '\n\n'
+
+
 # Process markdown files
-for f in listdir(path.dirname(path.realpath(sys.argv[0]))):
+for f in listdir(BASE_DIR):
 	if path.splitext(f)[1] == '.md':
 		with open(f, 'r') as h:
 			contents = h.read()
@@ -153,13 +189,14 @@ for f in listdir(path.dirname(path.realpath(sys.argv[0]))):
 			# Templates
 			new_contents = LIST_PATTERN.sub(list_repl, contents)
 			new_contents = SAMPLE_PATTERN.sub(arg_sample_repl, new_contents)
+			new_contents = DW_PATTERN.sub(dw_link_repl, new_contents)
 
 			# Sidebar
 			new_contents = SIDEBAR_PATTERN.sub(sidebar_repl, new_contents)
 
 			# TOC
-			headings = HEADING_PATTERN.findall(contents)
-			existing_toc = TOC_PATTERN.findall(contents)
+			headings = HEADING_PATTERN.findall(new_contents)
+			existing_toc = TOC_PATTERN.findall(new_contents)
 			toc = ['<!-- TOC -->']
 
 			if existing_toc and headings:
@@ -172,10 +209,10 @@ for f in listdir(path.dirname(path.realpath(sys.argv[0]))):
 					temp = '{}- [{}](#{})'.format(indentation, heading.strip(), anchor)
 					toc.append(temp)
 
-				toc = '\n'.join(toc) + '\n\n'
+				toc = '\n'.join(toc) + '\n<!-- END -->\n\n'
 				new_contents = new_contents.replace(existing_toc[0], toc, 1)
 
-		with open(f, 'w', newline='\n') as h:
+		with open(f, 'w') as h:
 			h.write(new_contents.strip() + '\n')
 
 # Check for unused YAML files
