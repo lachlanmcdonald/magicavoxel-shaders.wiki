@@ -1,3 +1,6 @@
+shaders:
+ - flood
+ - flood2
 examples:
 - src: /0.10.5/flood_example0.jpg
   text: Original

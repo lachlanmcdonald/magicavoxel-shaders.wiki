@@ -1,3 +1,5 @@
+shaders:
+- brush\diagonal
 directions:
 - label: Direction
   src: /0.10.4/diagonal3_direction0.png

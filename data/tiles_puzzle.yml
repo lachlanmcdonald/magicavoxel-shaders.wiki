@@ -1,3 +1,5 @@
+shaders:
+- brush\tiles_puzzle
 examples:
 - alt: Example
   src: /0.10.5/tiles_puzzle_example0.jpg

@@ -1,3 +1,5 @@
+shaders:
+- pyramid
 axis:
 - src: /0.11.0/pyramid_rect.png
   text: Original

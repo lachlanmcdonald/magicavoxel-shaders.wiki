@@ -1,3 +1,5 @@
+shaders:
+- case
 axis:
 - alt: Original
   label: Original

@@ -1,3 +1,5 @@
+shaders:
+- primitive\greebles1
 axis:
 - alt: Example of X-axis mode
   label: X-axis mode

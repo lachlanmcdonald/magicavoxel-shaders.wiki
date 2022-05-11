@@ -1,3 +1,5 @@
+shaders:
+- brush\zigzag3
 directions:
 - label: Direction
   src: /0.10.4/zigzag3_direction0.png

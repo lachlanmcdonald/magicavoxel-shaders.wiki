@@ -1,3 +1,6 @@
+shaders:
+  - brush\bricks
+  - brush\bricks_vert
 grout:
 - label: Grout
   src: /0.11.0/brick_grout_0.png

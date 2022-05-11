@@ -1,3 +1,6 @@
+shaders:
+ - sand
+ - sand2
 examples:
 - src: /0.10.5/sand_example00.png
 - src: /0.10.5/sand_example01.png

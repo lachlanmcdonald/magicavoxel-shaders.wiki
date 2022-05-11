@@ -1,3 +1,5 @@
+shaders:
+- primitive\prism
 examples:
 - src: /0.10.5/prism_example0.jpg
 - src: /0.10.5/prism_example1.jpg

@@ -1,3 +1,5 @@
+shaders:
+- brush\tiles
 examples:
 - raw: 2x2x2
   src: /0.11.0/tiles_2_2_2.png

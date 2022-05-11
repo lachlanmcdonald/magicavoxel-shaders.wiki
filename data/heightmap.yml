@@ -1,3 +1,5 @@
+shaders:
+- heightmap
 autobalance:
 - src: /0.13.0/heightmap-autobalance.png
 - label: Auto Balance

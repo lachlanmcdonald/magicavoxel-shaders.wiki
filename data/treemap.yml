@@ -1,3 +1,5 @@
+shaders:
+- brush\treemap
 mode:
 - label: Mode
   src: /0.11.2/treemap_mode0_compressed.jpg
