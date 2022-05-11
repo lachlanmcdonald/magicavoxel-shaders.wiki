@@ -6,7 +6,6 @@
 
 from os import path, listdir
 from pybars import Compiler
-import sys
 import yaml
 import re
 
@@ -52,10 +51,10 @@ HEADING_PATTERN = re.compile(r"""
 
 # Pattern to identify existing TOC
 TOC_PATTERN = re.compile(r"""
-	<!--\s+TOC\s+-->      # TOC marker
-	(?:\s*-\s+[^\n]+\n)*  # List items
-	\n+					  # New lines
-""", re.VERBOSE)
+	<!--\s+TOC\s+-->        # Marker
+	.*?                     # HTML
+	<!--\s+END\s+-->[\s\n]* # END marker
+""", re.DOTALL + re.VERBOSE + re.IGNORECASE)
 
 # Pattern to identify sidebar links
 SIDEBAR_PATTERN = re.compile(r"""
@@ -174,7 +173,7 @@ for f in listdir(BASE_DIR):
 					temp = '{}- [{}](#{})'.format(indentation, heading.strip(), anchor)
 					toc.append(temp)
 
-				toc = '\n'.join(toc) + '\n\n'
+				toc = '\n'.join(toc) + '\n<!-- END -->\n\n'
 				new_contents = new_contents.replace(existing_toc[0], toc, 1)
 
 		with open(f, 'w', newline='\n') as h:
