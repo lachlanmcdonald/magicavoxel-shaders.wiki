@@ -4,6 +4,7 @@
 - [Parameters](#parameters)
 - [Scale](#scale)
 - [Outline](#outline)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -46,4 +47,10 @@ Parameter | Description
 		<th>Outline: <code>20</code></th>
 	</tr>
 </table>
+<!-- END -->
+
+<!-- DW hex_tiles -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [hex_tiles](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/hex_tiles.txt)
 <!-- END -->
