@@ -10,6 +10,14 @@ import sys
 import yaml
 import re
 
+BASE_DIR = path.abspath(path.dirname(path.dirname(__file__)))
+DATA_DIR = path.join(BASE_DIR, 'data')
+IMAGE_BASE_URL = 'https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders'
+
+# Load YAML data
+YAML_DATA = {}
+SEEN_YAML_DATA = []
+
 # LIST template marker pattern
 LIST_PATTERN = re.compile(r"""
 	[\s\n]*<!--\s+LIST\s+    # Start of marker
@@ -56,33 +64,27 @@ SIDEBAR_PATTERN = re.compile(r"""
 	<!--\s+END\s+-->[\s\n]*      # END marker
 """, re.DOTALL + re.VERBOSE + re.IGNORECASE)
 
-IMAGE_BASE_URL = 'https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders'
-
 # Template compiler
 compiler = Compiler()
 
-with open(path.join(path.dirname(__file__), 'templates', 'list.hbs')) as f:
+with open(path.join(BASE_DIR, 'templates', 'list.hbs'), newline='\n') as f:
 	LIST_TEMPLATE = compiler.compile(f.read().strip())
 
-with open(path.join(path.dirname(__file__), 'templates', 'sample.hbs')) as f:
+with open(path.join(BASE_DIR, 'templates', 'sample.hbs'), newline='\n') as f:
 	SAMPLES_TEMPLATE = compiler.compile(f.read().strip())
 
-with open(path.join(path.dirname(__file__), 'templates', 'sidebar.hbs')) as f:
+with open(path.join(BASE_DIR, 'templates', 'sidebar.hbs'), newline='\n') as f:
 	SIDEBAR_TEMPLATE = compiler.compile(f.read().strip())
 
-# Load YAML data
-DATA_DIR = path.join(path.dirname(__file__), 'data')
-YAML_DATA = {}
-SEEN_YAML_DATA = []
-
+# Load YAML
 print("=> Reading YAML")
-for fp in listdir(DATA_DIR):
-	if path.splitext(fp)[1] == '.yml':
-		print("   {}".format(fp))
+for file_name in listdir(DATA_DIR):
+	if path.splitext(file_name)[1] == '.yml':
+		print("   {}".format(file_name))
 
-		with open(path.join(DATA_DIR, fp), 'r') as fh:
-			k = path.splitext(path.basename(fp))[0]
-			YAML_DATA[k] = yaml.safe_load(fh)
+		with open(path.join(DATA_DIR, file_name), 'r', newline='\n') as file_handle:
+			k = path.splitext(path.basename(file_name))[0]
+			YAML_DATA[k] = yaml.safe_load(file_handle)
 
 
 def chunks(j, n):
@@ -145,9 +147,9 @@ def sidebar_repl(match):
 	return '\n\n' + contents + '\n\n'
 
 # Process markdown files
-for f in listdir(path.dirname(path.realpath(sys.argv[0]))):
+for f in listdir(BASE_DIR):
 	if path.splitext(f)[1] == '.md':
-		with open(f, 'r') as h:
+		with open(f, 'r', newline='\n') as h:
 			contents = h.read()
 
 			# Templates

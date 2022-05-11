@@ -8,7 +8,8 @@ from os import path, listdir
 import yaml
 import json
 
-DATA_DIR = path.join(path.dirname(__file__), 'data')
+BASE_DIR = path.dirname(path.dirname(__file__))
+DATA_DIR = path.join(BASE_DIR, '..', 'data')
 
 for fp in listdir(DATA_DIR):
 	if path.splitext(fp)[1] == '.json':
