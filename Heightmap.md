@@ -1,4 +1,4 @@
-> The **heightmap** shader treats the first layer of voxels as a 2D height-map texture and extrudes upwards to create a 3D volume. The height is determined by the [_relative luminance_](https://en.wikipedia.org/wiki/Relative_luminance) of each voxel.
+> The **heightmap** shader treats the first layer of voxels as a 2D height-map texture and extrudes upwards to create a 3D volume. The height is determined by the [_relative luminance_](https://en.wikipedia.org/wiki/Relative_luminance) of each voxel, which is to say, the brighter the pixel the taller the extrusion.
 
 <!-- TOC -->
 - [Parameters](#parameters)
