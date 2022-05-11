@@ -1,3 +1,5 @@
+shaders:
+- hex_tiles
 scale:
 - label: Scale
   src: /0.13.1/hex_tiles_scale_5.jpg
