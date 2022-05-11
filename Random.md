@@ -6,6 +6,7 @@
 - [Parameters](#parameters)
   - [Threshold](#threshold)
 - [Axis Modes](#axis-modes)
+- [Download](#download)
 <!-- END -->
 
 ## Parameters
@@ -46,3 +47,9 @@ By default, voxels are replaced across all axes. But this can be restricted to t
 		<th>X &amp; Z axes</th>
 	</tr>
 </table>
+
+<!-- DW random -->
+## Download
+View the shaders below or [download the latest release](https://github.com/lachlanmcdonald/magicavoxel-shaders/releases):
+- [random](https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/random.txt)
+<!-- END -->
