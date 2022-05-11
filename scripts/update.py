@@ -162,10 +162,18 @@ def dw_link_repl(match):
 	assert yaml_file in YAML_DATA, '"{}" not in data ("{}")'.format(yaml_file, f)
 	assert 'shaders' in YAML_DATA[yaml_file], '"{}" not in data ("{}")'.format('shaders', yaml_file)
 
-	data = YAML_DATA[yaml_file]["shaders"]
+	shaders = []
+	for name in YAML_DATA[yaml_file]["shaders"]:
+		fix_name = re.sub(r'[\/\\]+', '/', name)
+
+		shaders.append({
+			"name": fix_name,
+			"url": "https://raw.githubusercontent.com/lachlanmcdonald/magicavoxel-shaders/master/shader/%s.txt" % fix_name
+		})
 
 	contents = DW_LINK_TEMPLATE({
 		'args': ' '.join(['DW', yaml_file]),
+		'shaders': shaders,
 	}).strip()
 	return '\n\n' + contents + '\n\n'
 
@@ -185,8 +193,8 @@ for f in listdir(BASE_DIR):
 			new_contents = SIDEBAR_PATTERN.sub(sidebar_repl, new_contents)
 
 			# TOC
-			headings = HEADING_PATTERN.findall(contents)
-			existing_toc = TOC_PATTERN.findall(contents)
+			headings = HEADING_PATTERN.findall(new_contents)
+			existing_toc = TOC_PATTERN.findall(new_contents)
 			toc = ['<!-- TOC -->']
 
 			if existing_toc and headings:
