@@ -2,8 +2,13 @@
 > 
 > Since the addition of the shader UI, default parameters and error-checking has been removed from the scripts. All arguments are required.
 
+- [erode](#erode)
+- [heightmap](#heightmap)
+- [terrain](#terrain)
 - [treemap](#treemap)
 - [gradient](#gradient)
+- [gradient_radial](#gradient_radial)
+- [clover2D](#clover2D)
 - [cellular2D](#cellular2D)
 - [cellular3D](#cellular3D)
 - [truchet](#truchet)
@@ -11,6 +16,7 @@
 - [bricks_vert](#bricks_vert)
 - [diagonal](#diagonal)
 - [grass](#grass)
+- [grass_fit](#grass_fit)
 - [grid](#grid)
 - [stairs](#stairs)
 - [stairs_runs](#stairs_runs)
@@ -19,7 +25,7 @@
 - [tiles_puzzle](#tiles_puzzle)
 - [tiles_uneven](#tiles_uneven)
 - [weave](#weave)
-- [zigzag](#zigzag)
+- [zigzag_range](#zigzag_range)
 - [zigzag2](#zigzag2)
 - [zigzag3](#zigzag3)
 - [case](#case)
@@ -42,6 +48,69 @@
 - [slice_z](#slice_z)
 - [soil](#soil)
 - [soil_replace](#soil_replace)
+# erode
+
+```
+xs erode [Threshold] [Scale] [Seed]
+```
+
+ID | Argument | Type | Range
+-- | -------- | ---- | -----
+`0` | **Threshold** | Integer | 1-25
+`1` | **Scale** | Integer | 1-20
+`2` | **Seed** | Integer | 1-100
+
+Example:
+
+```
+xs erode 9 6 0
+```
+[Top](#)
+# heightmap
+
+```
+xs heightmap [Blur] [Auto Balance] [Reverse]
+```
+
+ID | Argument | Type | Range
+-- | -------- | ---- | -----
+`0` | **Blur** | Integer | 0-10
+`1` | **Auto Balance** | Integer | 0-1
+`2` | **Reverse** | Integer | 0-1
+
+Example:
+
+```
+xs heightmap 0 1 0
+```
+[Top](#)
+# terrain
+
+```
+xs noise/terrain [Mode] [Direction] [Scale] [Iterations] [Octaves] [Contrast] [Shift] [Gain] [Lacunarity] [Noise] [Tile X] [Tile Y]
+```
+
+ID | Argument | Type | Range
+-- | -------- | ---- | -----
+`0` | **Mode** | Integer | 0-1
+`1` | **Direction** | Integer | 0-1
+`2` | **Scale** | Integer | 5-200
+`3` | **Iterations** | Integer | 1-3
+`4` | **Octaves** | Integer | 1-6
+`5` | **Contrast** | Integer | 0-100
+`6` | **Shift** | Integer | 0-100
+`7` | **Gain** | Integer | 0-100
+`8` | **Lacunarity** | Integer | 0-300
+`9` | **Noise** | Integer | 0-100
+`10` | **Tile X** | Integer | 0-40
+`11` | **Tile Y** | Integer | 0-40
+
+Example:
+
+```
+xs noise/terrain 0 0 50 3 5 50 50 65 201 5 0 0
+```
+[Top](#)
 # treemap
 
 ```
@@ -61,32 +130,79 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs brush/treemap 0 0 8 10 50 0 1
+xs brush/treemap 0 0 8 10 50 0 0
 ```
 [Top](#)
 # gradient
 
 ```
-xs brush/gradient [Mode] [Direction] [Noise] [Seed]
+xs brush/gradient [Mode] [Direction] [Dither] [Seed]
 ```
 
 ID | Argument | Type | Range
 -- | -------- | ---- | -----
 `0` | **Mode** | Integer | 0-5
 `1` | **Direction** | Integer | 0-5
-`2` | **Noise** | Integer | 0-50
+`2` | **Dither** | Integer | 0-50
 `3` | **Seed** | Integer | 1-100
 
 Example:
 
 ```
-xs brush/gradient 0 0 0 1
+xs brush/gradient 0 0 0 0
+```
+[Top](#)
+# gradient_radial
+
+```
+xs brush/gradient_radial [Mode] [Direction] [Flip] [X Position] [Y Position] [Scale] [Power] [Dither] [Seed]
+```
+
+ID | Argument | Type | Range
+-- | -------- | ---- | -----
+`0` | **Mode** | Integer | 0-5
+`1` | **Direction** | Integer | 0-2
+`2` | **Flip** | Integer | 0-1
+`3` | **X Position** | Integer | 0-100
+`4` | **Y Position** | Integer | 0-100
+`5` | **Scale** | Integer | 50-400
+`6` | **Power** | Integer | 0-10
+`7` | **Dither** | Integer | 0-50
+`8` | **Seed** | Integer | 1-100
+
+Example:
+
+```
+xs brush/gradient_radial 0 0 0 50 50 200 0 0 0
+```
+[Top](#)
+# clover2D
+
+```
+xs noise/clover2D [Mode] [Direction] [Scale] [Contrast] [Shift] [Noise] [Tile X] [Tile Y]
+```
+
+ID | Argument | Type | Range
+-- | -------- | ---- | -----
+`0` | **Mode** | Integer | 0-1
+`1` | **Direction** | Integer | 0-1
+`2` | **Scale** | Float | 1-20
+`3` | **Contrast** | Integer | 0-100
+`4` | **Shift** | Integer | 0-100
+`5` | **Noise** | Integer | 0-100
+`6` | **Tile X** | Integer | 0-40
+`7` | **Tile Y** | Integer | 0-40
+
+Example:
+
+```
+xs noise/clover2D 0 0 5 50 50 5 0 0
 ```
 [Top](#)
 # cellular2D
 
 ```
-xs brush/cellular2D [Mode] [Scale] [Jitter] [Noise] [Power] [Steps] [Seed] [Tile X] [Tile Y]
+xs noise/cellular2D [Mode] [Scale] [Jitter] [Noise] [Power] [Steps] [Seed] [Tile X] [Tile Y]
 ```
 
 ID | Argument | Type | Range
@@ -95,7 +211,7 @@ ID | Argument | Type | Range
 `1` | **Scale** | Integer | 1-100
 `2` | **Jitter** | Integer | -100-100
 `3` | **Noise** | Integer | 0-100
-`4` | **Power** | Float | 0-10
+`4` | **Power** | Integer | 0-10
 `5` | **Steps** | Integer | 0-40
 `6` | **Seed** | Integer | 1-100
 `7` | **Tile X** | Integer | 0-40
@@ -104,13 +220,13 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs brush/cellular2D 0 24 100 0 1 0 1 0 0
+xs noise/cellular2D 0 24 100 0 0 0 0 0 0
 ```
 [Top](#)
 # cellular3D
 
 ```
-xs brush/cellular3D [Mode] [Scale] [Jitter] [Noise] [Power] [Cavity] [Seed] [Tile X] [Tile Y] [Tile Z]
+xs noise/cellular3D [Mode] [Scale] [Jitter] [Noise] [Power] [Cavity] [Seed] [Tile X] [Tile Y] [Tile Z]
 ```
 
 ID | Argument | Type | Range
@@ -119,7 +235,7 @@ ID | Argument | Type | Range
 `1` | **Scale** | Integer | 1-100
 `2` | **Jitter** | Integer | -100-100
 `3` | **Noise** | Integer | 0-100
-`4` | **Power** | Float | 0-10
+`4` | **Power** | Integer | 0-10
 `5` | **Cavity** | Integer | 0-100
 `6` | **Seed** | Integer | 1-100
 `7` | **Tile X** | Integer | 0-40
@@ -129,7 +245,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs brush/cellular3D 0 24 100 0 1 50 1 0 0 0
+xs noise/cellular3D 0 24 100 0 0 50 0 0 0 0
 ```
 [Top](#)
 # truchet
@@ -142,13 +258,13 @@ ID | Argument | Type | Range
 -- | -------- | ---- | -----
 `0` | **Mode** | Integer | 0-2
 `1` | **Size** | Integer | 3-40
-`2` | **Noise** | Float | 0-100
+`2` | **Noise** | Integer | 0-100
 `3` | **Seed** | Integer | 1-100
 
 Example:
 
 ```
-xs brush/truchet 0 8 0 1
+xs brush/truchet 0 8 0 0
 ```
 [Top](#)
 # bricks
@@ -167,13 +283,13 @@ ID | Argument | Type | Range
 `5` | **Grout Size** | Integer | 0-256
 `6` | **Grout Color** | Integer | 0-255
 `7` | **Offset** | Integer | 0-256
-`8` | **Noise** | Float | 0-100
-`9` | **Threshold** | Float | 0-100
+`8` | **Noise** | Integer | 0-100
+`9` | **Threshold** | Integer | 0-100
 
 Example:
 
 ```
-xs brush/bricks 0 0 5 2 2 1 1 0 0 100
+xs brush/bricks 0 0 5 2 2 1 0 0 0 100
 ```
 [Top](#)
 # bricks_vert
@@ -192,13 +308,13 @@ ID | Argument | Type | Range
 `5` | **Grout Size** | Integer | 0-256
 `6` | **Grout Color** | Integer | 0-255
 `7` | **Offset** | Integer | 0-256
-`8` | **Noise** | Float | 0-100
-`9` | **Threshold** | Float | 0-100
+`8` | **Noise** | Integer | 0-100
+`9` | **Threshold** | Integer | 0-100
 
 Example:
 
 ```
-xs brush/bricks_vert 0 0 5 2 3 1 1 0 0 100
+xs brush/bricks_vert 0 0 5 2 3 1 0 0 0 100
 ```
 [Top](#)
 # diagonal
@@ -240,7 +356,26 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs brush/grass 0 0 2 50 1
+xs brush/grass 0 0 2 50 0
+```
+[Top](#)
+# grass_fit
+
+```
+xs grass_fit [Mode] [Density] [Height] [Seed]
+```
+
+ID | Argument | Type | Range
+-- | -------- | ---- | -----
+`0` | **Mode** | Integer | 0-4
+`1` | **Density** | Integer | 1-256
+`2` | **Height** | Integer | 1-256
+`3` | **Seed** | Integer | 1-100
+
+Example:
+
+```
+xs grass_fit 0 2 10 0
 ```
 [Top](#)
 # grid
@@ -261,7 +396,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs brush/grid 1 2 1 1 1 1
+xs brush/grid 0 0 0 0 0 0
 ```
 [Top](#)
 # stairs
@@ -280,7 +415,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs primitive/stairs 0 0 5 1
+xs primitive/stairs 0 0 5 0
 ```
 [Top](#)
 # stairs_runs
@@ -301,7 +436,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs primitive/stairs_runs 0 0 5 1 0 0
+xs primitive/stairs_runs 0 0 5 0 0 0
 ```
 [Top](#)
 # stairs_stringer
@@ -321,7 +456,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs primitive/stairs_stringer 0 0 5 1 0
+xs primitive/stairs_stringer 0 0 5 0 0
 ```
 [Top](#)
 # tiles
@@ -358,13 +493,13 @@ ID | Argument | Type | Range
 `2` | **Size Y** | Integer | 1-256
 `3` | **Line Color** | Integer | 0-255
 `4` | **Line Width** | Integer | 0-256
-`5` | **Noise** | Float | 0-100
+`5` | **Noise** | Integer | 0-100
 `6` | **Seed** | Integer | 1-100
 
 Example:
 
 ```
-xs brush/tiles_puzzle 0 4 4 16 1 0 1
+xs brush/tiles_puzzle 0 4 4 16 1 0 0
 ```
 [Top](#)
 # tiles_uneven
@@ -380,13 +515,13 @@ ID | Argument | Type | Range
 `2` | **Max** | Integer | 1-256
 `3` | **Line Color** | Integer | 0-255
 `4` | **Line Width** | Integer | 0-256
-`5` | **Noise** | Float | 0-100
+`5` | **Noise** | Integer | 0-100
 `6` | **Seed** | Integer | 1-100
 
 Example:
 
 ```
-xs brush/tiles_uneven 0 4 8 16 1 0 1
+xs brush/tiles_uneven 0 4 8 16 1 0 0
 ```
 [Top](#)
 # weave
@@ -406,13 +541,13 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs brush/weave 0 4 10 1 1
+xs brush/weave 0 4 10 1 0
 ```
 [Top](#)
-# zigzag
+# zigzag_range
 
 ```
-xs brush/zigzag [Direction] [Width]
+xs brush/zigzag_range [Direction] [Width]
 ```
 
 ID | Argument | Type | Range
@@ -423,7 +558,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs brush/zigzag 0 2
+xs brush/zigzag_range 0 2
 ```
 [Top](#)
 # zigzag2
@@ -476,7 +611,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs case 1
+xs case 0
 ```
 [Top](#)
 # cover
@@ -488,13 +623,13 @@ xs cover [Headroom] [Noise] [Seed]
 ID | Argument | Type | Range
 -- | -------- | ---- | -----
 `0` | **Headroom** | Integer | 1-256
-`1` | **Noise** | Float | 0-100
+`1` | **Noise** | Integer | 0-100
 `2` | **Seed** | Integer | 1-100
 
 Example:
 
 ```
-xs cover 1 0 1
+xs cover 0 0 0
 ```
 [Top](#)
 # flood
@@ -510,7 +645,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs flood 1
+xs flood 0
 ```
 [Top](#)
 # flood2
@@ -526,7 +661,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs flood2 1
+xs flood2 0
 ```
 [Top](#)
 # noise
@@ -546,7 +681,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs noise 1 1 1 1 1
+xs noise 0 0 0 0 0
 ```
 [Top](#)
 # outline
@@ -562,7 +697,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs outline 1
+xs outline 0
 ```
 [Top](#)
 # outline2
@@ -578,7 +713,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs outline2 1
+xs outline2 0
 ```
 [Top](#)
 # cylinder
@@ -616,7 +751,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs primitive/greebles1 0 32 4 4 4 1
+xs primitive/greebles1 0 32 4 4 4 0
 ```
 [Top](#)
 # greebles2
@@ -636,7 +771,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs primitive/greebles2 0 4 8 2 1
+xs primitive/greebles2 0 4 8 2 0
 ```
 [Top](#)
 # prism
@@ -665,13 +800,13 @@ xs pyramid [Noise] [Seed]
 
 ID | Argument | Type | Range
 -- | -------- | ---- | -----
-`0` | **Noise** | Float | 0-100
+`0` | **Noise** | Integer | 0-100
 `1` | **Seed** | Integer | 1-100
 
 Example:
 
 ```
-xs pyramid 0 1
+xs pyramid 0 0
 ```
 [Top](#)
 # random
@@ -682,13 +817,13 @@ xs random [Threshold] [Color]
 
 ID | Argument | Type | Range
 -- | -------- | ---- | -----
-`0` | **Threshold** | Float | 0-100
+`0` | **Threshold** | Integer | 0-100
 `1` | **Color** | Integer | 0-255
 
 Example:
 
 ```
-xs random 50 1
+xs random 50 0
 ```
 [Top](#)
 # sand
@@ -700,7 +835,7 @@ xs sand [Mode] [Threshold]
 ID | Argument | Type | Range
 -- | -------- | ---- | -----
 `0` | **Mode** | Integer | 0-2
-`1` | **Threshold** | Float | 0-100
+`1` | **Threshold** | Integer | 0-100
 
 Example:
 
@@ -717,7 +852,7 @@ xs sand2 [Mode] [Threshold]
 ID | Argument | Type | Range
 -- | -------- | ---- | -----
 `0` | **Mode** | Integer | 0-2
-`1` | **Threshold** | Float | 0-100
+`1` | **Threshold** | Integer | 0-100
 
 Example:
 
@@ -790,7 +925,7 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs soil 1 1
+xs soil 0 0
 ```
 [Top](#)
 # soil_replace
@@ -807,8 +942,8 @@ ID | Argument | Type | Range
 Example:
 
 ```
-xs soil_replace 1 1
+xs soil_replace 0 0
 ```
 [Top](#)
 
-<sub>This page was last generated: 2021-08-28 16:06:48.222145</sub>
+<sub>This page was last generated: 2022-12-29 16:46:07.791354</sub>
