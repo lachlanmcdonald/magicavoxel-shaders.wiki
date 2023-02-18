@@ -6,6 +6,7 @@
 
 from os import path, listdir
 from pybars import Compiler
+from copy import deepcopy
 import yaml
 import re
 
@@ -146,16 +147,43 @@ def arg_sample_repl(match):
 	}).strip()
 	return '\n\n' + contents + '\n\n'
 
-def sidebar_repl(matches):
+def sidebar_repl(_matches):
+	def parse(key, indent: 0):
+		assert key in YAML_DATA
+		data = YAML_DATA[key]
+
+		temp = []
+		for row in data:
+			temp.append({
+				'label': row['heading'],
+				'href': row['href'],
+				'indent': '  ' * indent
+			})
+
+			if 'sub_yaml' in row and row['sub_yaml'] in YAML_DATA:
+				sub_data = YAML_DATA[row['sub_yaml']]
+
+				for sub_row in sub_data:
+					temp.append({
+						'label': sub_row['heading'],
+						'href': sub_row['href'],
+						'indent': '  ' * (indent + 1)
+					})
+		return temp
+
+	brushes = parse('list_brushes', 1)
+	primitives = parse('list_primitives', 1)
+	volumes = parse('list_volumes', 1)
+
 	contents = SIDEBAR_TEMPLATE({
 		'items': [
 			{"label": 'Home', 'href': 'home'},
 			{"label": 'Brush Shaders', 'href': 'Brush-Shaders'},
-			*[{'label': x['heading'], 'href': x['href'], 'indent': '  '} for x in YAML_DATA['list_brushes']],
+			*brushes,
 			{"label": 'Primitive Brush Shaders', 'href': 'Brush-Shaders'},
-			*[{'label': x['heading'], 'href': x['href'], 'indent': '  '} for x in YAML_DATA['list_primitives']],
+			*primitives,
 			{"label": 'Volume Shaders', 'href': 'Volume-Shaders'},
-			*[{'label': x['heading'], 'href': x['href'], 'indent': '  '} for x in YAML_DATA['list_volumes']],
+			*volumes,
 			{"label": 'Commands', 'href': 'Commands'},
 			{"label": 'Terms', 'href': 'terms'},
 			{"label": 'Shaders in MagicaVoxel', 'href': 'Shaders-in-MagicaVoxel'},
