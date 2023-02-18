@@ -4,7 +4,19 @@
 	<tr>
 		<td valign="center" align="left"><a href="{{{href}}}"><img width="{{{@root.width}}}" src="{{{@root.image_base}}}{{{preview}}}{{#if cache}}?cache={{cache}}{{/if}}" alt=""></a></td>
 		<th valign="center" align="left"><a href="{{{href}}}">{{heading}}</a></th>
-		<td valign="center">{{content}}</td>
+		<td valign="center">
+			<p>{{content}}</p>
+			{{#if sublinks}}
+			<p>
+				{{#each sublinks}}
+					{{#if @first}}{{else}}
+					&nbsp;&bull;&nbsp;
+					{{/if}}
+					<a href="{{{href}}}">{{heading}}</a>
+				{{/each}}
+			</p>
+			{{/if}}
+		</td>
 	</tr>
 	{{/each}}
 </table>

@@ -6,6 +6,7 @@
 
 from os import path, listdir
 from pybars import Compiler
+from copy import deepcopy
 import yaml
 import re
 
@@ -104,16 +105,23 @@ def chunks(j, n):
 
 
 def list_repl(match):
-	k = match.group(1)
+	yaml_file = match.group(1)
 	width = match.group(2)
-	assert k in YAML_DATA, '{} not in data ({})'.format(k, f)
+	assert yaml_file in YAML_DATA, '{} not in data ({})'.format(yaml_file, f)
 
-	SEEN_YAML_DATA.append(k)
+	data = YAML_DATA[yaml_file]
+	SEEN_YAML_DATA.append(yaml_file)
+
+	for row in data:
+		if 'sub_yaml' in row:
+			sub_yaml = row['sub_yaml']
+			assert sub_yaml in YAML_DATA, '{} not in data'.format(sub_yaml)
+			row['sublinks'] = YAML_DATA[sub_yaml]
 
 	contents = LIST_TEMPLATE({
 		'image_base': IMAGE_BASE_URL,
-		'args': ' '.join(['LIST', k, width]),
-		'items': YAML_DATA[k],
+		'args': ' '.join(['LIST', yaml_file, width]),
+		'items': data,
 		'width': width
 	}).strip()
 	return '\n\n' + contents + '\n\n'
@@ -127,7 +135,6 @@ def arg_sample_repl(match):
 	assert key in YAML_DATA[yaml_file], '"{}" not in data ("{}")'.format(key, yaml_file)
 
 	data = YAML_DATA[yaml_file][key]
-
 	SEEN_YAML_DATA.append(yaml_file)
 
 	contents = SAMPLES_TEMPLATE({
@@ -140,16 +147,43 @@ def arg_sample_repl(match):
 	}).strip()
 	return '\n\n' + contents + '\n\n'
 
-def sidebar_repl(matches):
+def sidebar_repl(_matches):
+	def parse(key, indent: 0):
+		assert key in YAML_DATA
+		data = YAML_DATA[key]
+
+		temp = []
+		for row in data:
+			temp.append({
+				'label': row['heading'],
+				'href': row['href'],
+				'indent': '  ' * indent
+			})
+
+			if 'sub_yaml' in row and row['sub_yaml'] in YAML_DATA:
+				sub_data = YAML_DATA[row['sub_yaml']]
+
+				for sub_row in sub_data:
+					temp.append({
+						'label': sub_row['heading'],
+						'href': sub_row['href'],
+						'indent': '  ' * (indent + 1)
+					})
+		return temp
+
+	brushes = parse('list_brushes', 1)
+	primitives = parse('list_primitives', 1)
+	volumes = parse('list_volumes', 1)
+
 	contents = SIDEBAR_TEMPLATE({
 		'items': [
 			{"label": 'Home', 'href': 'home'},
 			{"label": 'Brush Shaders', 'href': 'Brush-Shaders'},
-			*[{'label': x['heading'], 'href': x['href'], 'indent': '  '} for x in YAML_DATA['list_brushes']],
+			*brushes,
 			{"label": 'Primitive Brush Shaders', 'href': 'Brush-Shaders'},
-			*[{'label': x['heading'], 'href': x['href'], 'indent': '  '} for x in YAML_DATA['list_primitives']],
+			*primitives,
 			{"label": 'Volume Shaders', 'href': 'Volume-Shaders'},
-			*[{'label': x['heading'], 'href': x['href'], 'indent': '  '} for x in YAML_DATA['list_volumes']],
+			*volumes,
 			{"label": 'Commands', 'href': 'Commands'},
 			{"label": 'Terms', 'href': 'terms'},
 			{"label": 'Shaders in MagicaVoxel', 'href': 'Shaders-in-MagicaVoxel'},

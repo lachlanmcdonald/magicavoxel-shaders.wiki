@@ -34,6 +34,7 @@
   heading: Soil & Cover
   href: Soil-&-Cover
   preview: /icons1/soil.png
+  sub_yaml: list_soil_cover
 - content: Randomly generates noise of a specified size within a range of colors
   heading: Noise
   href: noise

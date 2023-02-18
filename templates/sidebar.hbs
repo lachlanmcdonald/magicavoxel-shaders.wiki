@@ -1,5 +1,9 @@
 <!-- SIDEBAR -->
 {{#each items}}
+{{#if href}}
 {{{indent}}}- [{{{label}}}]({{{href}}})
+{{else}}
+{{{indent}}}- {{{label}}}
+{{/if}}
 {{/each}}
 <!-- END -->

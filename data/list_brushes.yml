@@ -8,6 +8,7 @@
   heading: Noise Brushes
   href: Noise-Brushes
   preview: /icons2/cellular2D.png
+  sub_yaml: list_noise
 - cache: 203
   content: Generates different styles of gradients
   heading: Gradient Brush
