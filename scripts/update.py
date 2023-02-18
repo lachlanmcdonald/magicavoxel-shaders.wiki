@@ -104,16 +104,23 @@ def chunks(j, n):
 
 
 def list_repl(match):
-	k = match.group(1)
+	yaml_file = match.group(1)
 	width = match.group(2)
-	assert k in YAML_DATA, '{} not in data ({})'.format(k, f)
+	assert yaml_file in YAML_DATA, '{} not in data ({})'.format(yaml_file, f)
 
-	SEEN_YAML_DATA.append(k)
+	data = YAML_DATA[yaml_file]
+	SEEN_YAML_DATA.append(yaml_file)
+
+	for row in data:
+		if 'sub_yaml' in row:
+			sub_yaml = row['sub_yaml']
+			assert sub_yaml in YAML_DATA, '{} not in data'.format(sub_yaml)
+			row['sublinks'] = YAML_DATA[sub_yaml]
 
 	contents = LIST_TEMPLATE({
 		'image_base': IMAGE_BASE_URL,
-		'args': ' '.join(['LIST', k, width]),
-		'items': YAML_DATA[k],
+		'args': ' '.join(['LIST', yaml_file, width]),
+		'items': data,
 		'width': width
 	}).strip()
 	return '\n\n' + contents + '\n\n'
@@ -127,7 +134,6 @@ def arg_sample_repl(match):
 	assert key in YAML_DATA[yaml_file], '"{}" not in data ("{}")'.format(key, yaml_file)
 
 	data = YAML_DATA[yaml_file][key]
-
 	SEEN_YAML_DATA.append(yaml_file)
 
 	contents = SAMPLES_TEMPLATE({

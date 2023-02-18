@@ -13,8 +13,10 @@
   heading: Stairs Brushes
   href: Stairs-Brushes
   preview: /icons1/stairs.png
+  sub_yaml: list_stairs
 - cache: 202
   content: Generates greebles
   heading: Greeble Brushes
   href: Greeble-Brushes
   preview: /icons1/greebles.png
+  sub_yaml: list_greebles
