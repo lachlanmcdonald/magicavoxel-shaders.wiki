@@ -5,12 +5,16 @@
 	<tr>
 		<td valign="center" align="left"><a href="greebles1"><img width="240" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/greebles1.png?cache=202" alt=""></a></td>
 		<th valign="center" align="left"><a href="greebles1">greebles1</a></th>
-		<td valign="center">Randomly generates cuboids and then subtracts voxels that overlap.</td>
+		<td valign="center">
+			<p>Randomly generates cuboids and then subtracts voxels that overlap.</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="greebles2"><img width="240" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/greebles2.png?cache=202" alt=""></a></td>
 		<th valign="center" align="left"><a href="greebles2">greebles2</a></th>
-		<td valign="center">Generates an uneven grid and then randomly insets each cell.</td>
+		<td valign="center">
+			<p>Generates an uneven grid and then randomly insets each cell.</p>
+		</td>
 	</tr>
 </table>
 <!-- END -->

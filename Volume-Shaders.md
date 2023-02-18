@@ -21,62 +21,91 @@ Some shaders, like [Pyramid](pyramid) and [Sand](sand), add voxels layer-by-late
 	<tr>
 		<td valign="center" align="left"><a href="Heightmap"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons2/heightmap.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="Heightmap">Heightmap</a></th>
-		<td valign="center">Transforms a 2D height-map texture into a 3D volume</td>
+		<td valign="center">
+			<p>Transforms a 2D height-map texture into a 3D volume</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="Erode"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons2/erode.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="Erode">Erode</a></th>
-		<td valign="center">Erodes selected colors using a noise texture</td>
+		<td valign="center">
+			<p>Erodes selected colors using a noise texture</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="Grass-Fit"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons2/grass_fit.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="Grass-Fit">Grass Fit</a></th>
-		<td valign="center">Generates generates randomly protruding lines of voxels with a constant distribution</td>
+		<td valign="center">
+			<p>Generates generates randomly protruding lines of voxels with a constant distribution</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="slices"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/slice.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="slices">Slices</a></th>
-		<td valign="center">Removes a segment of the volume and shuffles voxels to fill its place</td>
+		<td valign="center">
+			<p>Removes a segment of the volume and shuffles voxels to fill its place</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="case"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/case.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="case">Case</a></th>
-		<td valign="center">Surrounds/encases voxels</td>
+		<td valign="center">
+			<p>Surrounds/encases voxels</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="pyramid"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/pyramid.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="pyramid">Pyramid</a></th>
-		<td valign="center">Iteratively generate a pyramid</td>
+		<td valign="center">
+			<p>Iteratively generate a pyramid</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="sand"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/sand.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="sand">Sand</a></th>
-		<td valign="center">Iteratively generate jagged voxels; i.e. piles of sand or cliffs</td>
+		<td valign="center">
+			<p>Iteratively generate jagged voxels; i.e. piles of sand or cliffs</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="outline"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/outline.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="outline">Outline</a></th>
-		<td valign="center">Creates an outline where voxels meet a voxel of a different color</td>
+		<td valign="center">
+			<p>Creates an outline where voxels meet a voxel of a different color</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="Soil-&-Cover"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/soil.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="Soil-&-Cover">Soil &amp; Cover</a></th>
-		<td valign="center">Generates voxels above other voxels; i.e. snow or grass</td>
+		<td valign="center">
+			<p>Generates voxels above other voxels; i.e. snow or grass</p>
+			<p>
+					<a href="Soil">Soil</a>
+					&nbsp;&bull;&nbsp;
+					<a href="Cover">Cover</a>
+			</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="noise"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/noise.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="noise">Noise</a></th>
-		<td valign="center">Randomly generates noise of a specified size within a range of colors</td>
+		<td valign="center">
+			<p>Randomly generates noise of a specified size within a range of colors</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="random"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/random.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="random">Random</a></th>
-		<td valign="center">Randomly generates noise with a set threshold</td>
+		<td valign="center">
+			<p>Randomly generates noise with a set threshold</p>
+		</td>
 	</tr>
 	<tr>
 		<td valign="center" align="left"><a href="flood"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons1/flood.png" alt=""></a></td>
 		<th valign="center" align="left"><a href="flood">Flood</a></th>
-		<td valign="center">Generates a flood effect</td>
+		<td valign="center">
+			<p>Generates a flood effect</p>
+		</td>
 	</tr>
 </table>
 <!-- END -->
