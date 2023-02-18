@@ -21,6 +21,7 @@
   - [Stairs Brushes](Stairs-Brushes)
   - [Greeble Brushes](Greeble-Brushes)
 - [Volume Shaders](Volume-Shaders)
+  - [Knife](Knife)
   - [Heightmap](Heightmap)
   - [Erode](Erode)
   - [Grass Fit](Grass-Fit)

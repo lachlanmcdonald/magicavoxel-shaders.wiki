@@ -7,7 +7,7 @@
 
 ## Examples
 
-Example of `knife_y` used to remove a chunk of a model:
+Example of `knife_y`:
 
 <!-- SAMPLE knife example3 2 -->
 <table>
@@ -18,7 +18,7 @@ Example of `knife_y` used to remove a chunk of a model:
 </table>
 <!-- END -->
 
-Example of `knife_z` used to remove entire chunks of a model:
+Example of using `knife_z` to remove a chunk from the middle of a model:
 
 <!-- SAMPLE knife example1 2 -->
 <table>

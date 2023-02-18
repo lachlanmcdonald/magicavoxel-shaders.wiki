@@ -1,3 +1,7 @@
+- content: Removes voxels and shuffles to fill the remaining space.
+  heading: Knife
+  href: Knife
+  preview: /icons2/knife.png
 - content: Transforms a 2D height-map texture into a 3D volume
   heading: Heightmap
   href: Heightmap
