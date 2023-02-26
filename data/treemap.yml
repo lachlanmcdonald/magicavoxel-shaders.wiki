@@ -2,49 +2,49 @@ shaders:
 - brush\treemap
 mode:
 - label: Mode
-  value: '0'
-  src: treemap_mode_0.png
-  text: Colors are selected at random
+  src: /0.14.0/treemap_mode_0.png
+  value: "0"
+  text: Colors and heights are selected at random
 - label: Mode
-  value: '1'
-  src: treemap_mode_1.png
-  text: Colors are selected based on the height of each region
+  src: /0.14.0/treemap_mode_1.png
+  value: "1"
+  text: Color is selected based on the hight of each area
 - label: Mode
-  value: '2'
-  raw: Reverse of <code>1</code>
-  src: treemap_mode_2.png
+  src: /0.14.0/treemap_mode_2.png
+  value: "2"
+  raw: Reverse of Mode <code>1</code>
 - label: Mode
-  value: '3'
-  text: The colors are spread over the height of each region as a gradient
-  src: treemap_mode_3.png
+  src: /0.14.0/treemap_mode_3.png
+  value: "3"
+  text: Colors are distributed as a gradient
 - label: Mode
-  value: '4'
-  raw: Reverse of <code>3</code>
-  src: treemap_mode_4.png
-iterations:
-- label: Iterations
-  value: '4'
-  src: treemap_iterations_4.png
-- label: Iterations
-  value: '8'
-  src: treemap_iterations_8.png
-- label: Iterations
-  value: '16'
-  src: treemap_iterations_16.png
+  src: /0.14.0/treemap_mode_4.png
+  value: "4"
+  raw: Reverse of Mode <code>3</code>
 bias:
 - label: Bias
-  value: '20'
-  src: treemap_bias_20.png
+  src: /0.14.0/treemap_bias_20.png
+  value: "20"
 - label: Bias
-  value: '50'
-  src: treemap_bias_50.png
+  src: /0.14.0/treemap_bias_50.png
+  value: "50"
 - label: Bias
-  value: '80'
-  src: treemap_bias_80.png
+  src: /0.14.0/treemap_bias_80.png
+  value: "80"
 edge:
 - label: Edge
-  value: '0'
-  src: treemap_edge_0.png
+  src: /0.14.0/treemap_edge_0.png
+  value: "0"
 - label: Edge
-  value: '28'
-  src: treemap_edge_20.png
+  src: /0.14.0/treemap_edge_20.png
+  value: "20"
+iterations:
+- label: Iterations
+  src: /0.14.0/treemap_iterations_4.png
+  value: "4"
+- label: Iterations
+  src: /0.14.0/treemap_iterations_8.png
+  value: "8"
+- label: Iterations
+  src: /0.14.0/treemap_iterations_16.png
+  value: "16"
