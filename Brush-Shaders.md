@@ -77,7 +77,7 @@ However, the **Paint** mode can also be used to replace only selected voxels. Fo
 					&nbsp;&bull;&nbsp;
 					<a href="Cellular3D-Noise-Brush">Cellular 3D Noise</a>
 					&nbsp;&bull;&nbsp;
-					<a href="clover3D-Noise-Brush">Clover 2D Noise</a>
+					<a href="Clover2D-Noise-Brush">Clover 2D Noise</a>
 			</p>
 		</td>
 	</tr>

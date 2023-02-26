@@ -24,8 +24,8 @@
 		</td>
 	</tr>
 	<tr>
-		<td valign="center" align="left"><a href="clover3D-Noise-Brush"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons/icon_clover2D.png" alt=""></a></td>
-		<th valign="center" align="left"><a href="clover3D-Noise-Brush">Clover 2D Noise</a></th>
+		<td valign="center" align="left"><a href="Clover2D-Noise-Brush"><img width="120" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons/icon_clover2D.png" alt=""></a></td>
+		<th valign="center" align="left"><a href="Clover2D-Noise-Brush">Clover 2D Noise</a></th>
 		<td valign="center">
 			Generates 2D Clover noise
 		</td>

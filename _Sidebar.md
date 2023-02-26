@@ -6,7 +6,7 @@
     - [Terrain](Terrain)
     - [Cellular 2D Noise](Cellular2D-Noise-Brush)
     - [Cellular 3D Noise](Cellular3D-Noise-Brush)
-    - [Clover 2D Noise](clover3D-Noise-Brush)
+    - [Clover 2D Noise](Clover2D-Noise-Brush)
   - [Gradient Brush](Gradient-Brush)
   - [Radial Gradient Brush](Gradient-Radial-Brush)
   - [Grass Brush](Grass-Brush)
