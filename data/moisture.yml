@@ -1,0 +1,42 @@
+shaders:
+- moisture
+direction:
+- raw: Input
+  src: /0.14.0/moisture_direction_0.png
+- raw: Direction <code>0</code><br>Flip <code>0</code>
+  src: /0.14.0/moisture_direction_0_flip_0.png
+- raw: Direction <code>0</code><br>Flip <code>1</code>
+  src: /0.14.0/moisture_direction_0_flip_1.png
+- raw: Input
+  src: /0.14.0/moisture_direction_1.png
+- raw: Direction <code>1</code><br>Flip <code>0</code>
+  src: /0.14.0/moisture_direction_1_flip_0.png
+- raw: Direction <code>1</code><br>Flip <code>1</code>
+  src: /0.14.0/moisture_direction_1_flip_1.png
+jitter:
+- label: Jitter
+  src: /0.14.0/moisture_jitter_0.png
+  value: "0"
+- label: Jitter
+  src: /0.14.0/moisture_jitter_5.png
+  value: "5"
+- label: Jitter
+  src: /0.14.0/moisture_jitter_10.png
+  value: "10"
+lengths:
+- src: /0.14.0/moisture_min_4_max_8.png
+  raw: Min Length <code>4</code><br>Max Length <code>8</code>
+- src: /0.14.0/moisture_min_12_max_24.png
+  raw: Min Length <code>12</code><br>Max Length <code>24</code>
+- src: /0.14.0/moisture_min_2_max_40.png
+  raw: Min Length <code>2</code><br>Max Length <code>40</code>
+scale:
+- src: /0.14.0/moisture_scale_1.png
+  label: Scale
+  value: "1"
+- src: /0.14.0/moisture_scale_5.png
+  label: Scale
+  value: "5"
+- src: /0.14.0/moisture_scale_10.png
+  label: Scale
+  value: "10"

@@ -2,23 +2,23 @@
   content: Generates alternating rows of bricks or tiles
   heading: Brick Brushes
   href: Brick-Brushes
-  preview: /icons2/bricks.png
+  preview: /icons/icon_bricks.png
 - cache: 203
   content: Generates different types of noise
   heading: Noise Brushes
   href: Noise-Brushes
-  preview: /icons2/cellular2D.png
+  preview: /icons/icon_terrain.png
   sub_yaml: list_noise
 - cache: 203
   content: Generates different styles of gradients
   heading: Gradient Brush
   href: Gradient-Brush
-  preview: /icons2/gradient.png
+  preview: /icons/icon_gradient.png
 - cache: 203
   content: Generates different styles of radial gradients
   heading: Radial Gradient Brush
   href: Gradient-Radial-Brush
-  preview: /icons2/gradient_radial.png
+  preview: /icons/icon_gradient_radial.png
 - cache: 203
   content: Generates generates randomly protruding lines of voxels with a constant distribution
   heading: Grass Brush
@@ -69,3 +69,8 @@
   heading: Treemap Brush
   href: Treemap-Brush
   preview: /icons2/treemap.png
+- cache: 203
+  content: Generates a hex tile pattern
+  heading: Hex Tiles Brush
+  href: Tiles-Hex-Brush
+  preview: /icons/icon_hextiles.png

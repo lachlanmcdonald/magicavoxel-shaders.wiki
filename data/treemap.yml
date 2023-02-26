@@ -2,14 +2,49 @@ shaders:
 - brush\treemap
 mode:
 - label: Mode
-  src: /0.11.2/treemap_mode0_compressed.jpg
-  text: Clusters height and colors are generated at random
-  value: '0'
+  src: /0.14.0/treemap_mode_0.png
+  value: "0"
+  text: Colors and heights are selected at random
 - label: Mode
-  src: /0.11.2/treemap_mode1_compressed.jpg
-  text: Clusters height and colors are based on the cluster area
-  value: '1'
+  src: /0.14.0/treemap_mode_1.png
+  value: "1"
+  text: Color is selected based on the hight of each area
 - label: Mode
-  raw: Same as mode <code>1</code> but in reverse
-  src: /0.11.2/treemap_mode2_compressed.jpg
-  value: '2'
+  src: /0.14.0/treemap_mode_2.png
+  value: "2"
+  raw: Reverse of Mode <code>1</code>
+- label: Mode
+  src: /0.14.0/treemap_mode_3.png
+  value: "3"
+  text: Colors are distributed as a gradient
+- label: Mode
+  src: /0.14.0/treemap_mode_4.png
+  value: "4"
+  raw: Reverse of Mode <code>3</code>
+bias:
+- label: Bias
+  src: /0.14.0/treemap_bias_20.png
+  value: "20"
+- label: Bias
+  src: /0.14.0/treemap_bias_50.png
+  value: "50"
+- label: Bias
+  src: /0.14.0/treemap_bias_80.png
+  value: "80"
+edge:
+- label: Edge
+  src: /0.14.0/treemap_edge_0.png
+  value: "0"
+- label: Edge
+  src: /0.14.0/treemap_edge_20.png
+  value: "20"
+iterations:
+- label: Iterations
+  src: /0.14.0/treemap_iterations_4.png
+  value: "4"
+- label: Iterations
+  src: /0.14.0/treemap_iterations_8.png
+  value: "8"
+- label: Iterations
+  src: /0.14.0/treemap_iterations_16.png
+  value: "16"

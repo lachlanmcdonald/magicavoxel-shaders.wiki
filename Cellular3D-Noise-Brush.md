@@ -16,17 +16,17 @@
 Parameter | Description
 --------- | -----------
 **Mode**   | See below
-**Scale**  | Scale of the pattern
+**Scale**  | Scale of the noise texture
 **Jitter** | Jitter of the points; values closer to `-100` and `100` are random, and values closer to `0` produce a more uniform pattern.
 **Noise**  | Amount of additional noise to introduce to the pattern
 **Power**  | Applies a power curve to the noise, values less than `1` reduce the curve, creating sharp peaks. Values greater than `1` round the curve, creating increasingly more rounded peaks.
 **Cavity**  | Adjusts the spread of the inner cavity (for modes `0` and `3`)
 **Seed**   | Global seed
-**Tile X** | Tile offet on the X-axis
-**Tile Y** | Tile offet on the Y-axis
-**Tile z** | Tile offet on the Z-axis
+**Tile X** | Tile offset on the X-axis
+**Tile Y** | Tile offset on the Y-axis
+**Tile z** | Tile offset on the Z-axis
 
-**Tile X**, **Tile Y**, and **Tile Z** parameters are used to generate noise over multiple adjacent volumes. For instance, to create a terrain that exceeds the 256<sup>2</sup> size limit.
+**Tile X**, **Tile Y**, and **Tile Z** parameters are used to generate noise over multiple adjacent volumes. For instance, to create a texture that exceeds the 256<sup>2</sup> size limit.
 
 ### Mode
 

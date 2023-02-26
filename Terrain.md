@@ -27,9 +27,9 @@ Parameter | Description
 **Shift**      | Shift the mid-point of the height-map. The default value of `50` represents the normal mid-point.
 **Gain**       | Influence of each iteration. Effectively this multiplies each iteration.Smaller values produce smoother terrain, and higher values produce more turbulance and noise.
 **Lacunarity** | Lacunarity
-**Noise**      | Additional color noise (does not change the terrain.)
-**Tile X** | Tile offet on the X-axis
-**Tile Y** | Tile offet on the Y-axis
+**Noise**      | Additional color noise (without affecting terrain shape)
+**Tile X** | Tile offset on the X-axis
+**Tile Y** | Tile offset on the Y-axis
 
 **Tile X** and **Tile Y** parameters are used to generate noise over multiple adjacent volumes. For instance, to create a terrain that exceeds the 256<sup>2</sup> size limit.
 

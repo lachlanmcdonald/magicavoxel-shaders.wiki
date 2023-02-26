@@ -1,5 +1,7 @@
 > The **`slice_x`**, **`slice_y`**, and **`slice_z`** shaders remove a segment of the volume and shuffles voxels to fill its place
 
+**Note:** This shader has been replaced by [Knife](/Knife).
+
 ## Parameters
 
 Parameter | Description

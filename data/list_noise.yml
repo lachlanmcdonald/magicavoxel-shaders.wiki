@@ -1,12 +1,16 @@
 - content: Generates terrain-like topography
   heading: Terrain
   href: Terrain
-  preview: /icons2/terrain.png
+  preview: /icons/icon_terrain.png
 - content: Generates 2D cellular noise
   heading: Cellular 2D Noise
   href: Cellular2D-Noise-Brush
-  preview: /icons2/cellular2D.png
+  preview: /icons/icon_cellular2D.png
 - content: Generates 3D cellular noise
   heading: Cellular 3D Noise
   href: Cellular3D-Noise-Brush
-  preview: /icons2/cellular3D.png
+  preview: /icons/icon_cellular3D.png
+- content: Generates 2D Clover noise
+  heading: Clover 2D Noise
+  href: clover3D-Noise-Brush
+  preview: /icons/icon_clover2D.png

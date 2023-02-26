@@ -1,0 +1,13 @@
+shaders:
+- knife_x
+- knife_y
+- knife_z
+example1:
+- src: /0.13.1/knife_z_example1.jpg
+- src: /0.13.1/knife_z_example2.jpg
+example2:
+- src: /0.13.1/knife_z_example3.jpg
+- src: /0.13.1/knife_z_example4.jpg
+example3:
+- src: /0.13.1/knife_y_example1.jpg
+- src: /0.13.1/knife_y_example2.jpg
