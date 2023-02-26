@@ -165,6 +165,13 @@ However, the **Paint** mode can also be used to replace only selected voxels. Fo
 			Generates a treemap pattern
 		</td>
 	</tr>
+	<tr>
+		<td valign="center" align="left"><a href="Tiles-Hex-Brush"><img width="80" src="https://s3.amazonaws.com/misc.lachlanmcdonald.com/magicavoxel-shaders/icons/icon_hextiles.png?cache=203" alt=""></a></td>
+		<th valign="center" align="left"><a href="Tiles-Hex-Brush">Hex Tiles Brush</a></th>
+		<td valign="center">
+			Generates a hex tile pattern
+		</td>
+	</tr>
 </table>
 <!-- END -->
 

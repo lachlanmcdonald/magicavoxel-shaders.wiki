@@ -19,6 +19,7 @@
   - [Zigzag Brushes](Zigzag-Brushes)
   - [Truchet Brush](Truchet-Brush)
   - [Treemap Brush](Treemap-Brush)
+  - [Hex Tiles Brush](Tiles-Hex-Brush)
 - [Primitive Brush Shaders](Brush-Shaders)
   - [Prism Brush](Prism-Brush)
   - [Cylinder Brush](Cylinder-Brush)

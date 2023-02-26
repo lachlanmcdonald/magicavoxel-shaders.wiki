@@ -69,3 +69,8 @@
   heading: Treemap Brush
   href: Treemap-Brush
   preview: /icons2/treemap.png
+- cache: 203
+  content: Generates a hex tile pattern
+  heading: Hex Tiles Brush
+  href: Tiles-Hex-Brush
+  preview: /icons/icon_hextiles.png
