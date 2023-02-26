@@ -48,7 +48,7 @@ mode:
   value: '4'
 - label: Mode
   src: /0.11.2/gradient_mode5_compressed.jpg
-  text: Ordered Dithering (using a 4x4 Bayer Matrix)
+  text: Ordered dithering (using a 4x4 Bayer Matrix)
   value: '5'
 noise:
 - label: Noise

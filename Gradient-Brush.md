@@ -57,7 +57,7 @@ Parameter | Description
 	</tr>
 	<tr>
 		<td valign="top">Waveform noise</td>
-		<td valign="top">Ordered Dithering (using a 4x4 Bayer Matrix)</td>
+		<td valign="top">Ordered dithering (using a 4x4 Bayer Matrix)</td>
 	</tr>
 </table>
 <!-- END -->
