@@ -1,7 +1,11 @@
-- content: Removes voxels and shuffles to fill the remaining space.
+- content: Removes voxels and shuffles to fill the remaining space
   heading: Knife
   href: Knife
-  preview: /icons2/knife.png
+  preview: /icons/icon_knife.png
+- content: Generates the effect of downward or upward streaks
+  heading: Moisture
+  href: moisture
+  preview: /icons/icon_moisture.png
 - content: Transforms a 2D height-map texture into a 3D volume
   heading: Heightmap
   href: Heightmap
