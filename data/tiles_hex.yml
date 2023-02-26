@@ -1,0 +1,19 @@
+shaders:
+- tiles_hex
+scale:
+- label: Scale
+  src: /0.14.0/tiles_hex_scale_10.png
+  value: '10'
+- label: Scale
+  src: /0.14.0/tiles_hex_scale_20.png
+  value: '20'
+outline:
+- label: Outline
+  src: /0.14.0/tiles_hex_outline_m20.png
+  value: '-20'
+- label: Outline
+  src: /0.14.0/tiles_hex_outline_0.png
+  value: '0'
+- label: Outline
+  src: /0.14.0/tiles_hex_outline_20.png
+  value: '20'
